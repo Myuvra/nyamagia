@@ -1,0 +1,811 @@
+{
+  "schema": "nyamagia.cartridge-manifest/v1",
+  "name": "nyamagia",
+  "version": "0.5.0",
+  "profile": "agnostic",
+  "generated": "2026-11-30",
+  "spec_sha256": "b13177ceb5ee00bc45c553b86d1021df451670efbd6f8fe3467c4f5256211276",
+  "counts": {
+    "included": 131,
+    "substituted": 4,
+    "missing": 0,
+    "inactive": 2
+  },
+  "license_files": [
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "nodes": [
+    {
+      "id": "CO-BRIDGE",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/bridge.md",
+      "sha256": "7cbbe76aef37f2ec26295a1d55ae91f39d11de23f18a7e2d5513903f0aa136bf"
+    },
+    {
+      "id": "CO-EVOLUTION",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/evolution.md",
+      "sha256": "ccbf079a5119fe1acdea238bc80358b7a2b21447339d8ef9a38599deeb2c1fe5"
+    },
+    {
+      "id": "CO-PRIVACY",
+      "kind": "contract",
+      "path": ".agents/nyamagia/contracts/privacy.md",
+      "sha256": "9a900b89a45d2626845be04165d7577f0eecbac216a83ce20a8e62a06ace2283"
+    },
+    {
+      "id": "NY-ETYMOLOGY",
+      "kind": "lexicon",
+      "path": ".agents/nyamagia/ETYMOLOGY.md",
+      "sha256": "459f85db9f578398116104e61eab4e8d871e57681c256207ffb094f7de850694"
+    },
+    {
+      "id": "NY-GRAMMAR",
+      "kind": "grammar",
+      "path": ".agents/nyamagia/GRAMMAR.md",
+      "sha256": "3b47d2adde22125aa8fd37c7360b5fa7f293c9f316403b07501d2e4cf6bf40e0"
+    },
+    {
+      "id": "RE-OBSERVATION-NOT-INCORPORATION",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/observation-not-incorporation.md",
+      "sha256": "1b29c20d4611bd54ded42d719e36655fa25d275fda91c1c84c0afbef7616b79d"
+    },
+    {
+      "id": "RE-REVIEWABLE-CHANGE",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/reviewable-change.md",
+      "sha256": "b129b4f52df7d19274b5447af24d6067af7afb0dc26d4d7c4305e00ce6d4b91a"
+    },
+    {
+      "id": "RE-SYSTEMS-THINKING",
+      "kind": "realema",
+      "path": ".agents/nyamagia/realemas/systems-thinking.md",
+      "sha256": "ee731aa9938568f2a2e018fe6046bd56ad06ef748511612a7048e5bb3f381880"
+    },
+    {
+      "id": "ROLE-ARCHIVISTA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/archivista.md",
+      "sha256": "46c9ff48027f3ed69a47e597d52a311ac55f66c4519511199ceb9065ecd1d9b6"
+    },
+    {
+      "id": "ROLE-ARQUITECTA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/arquitecta.md",
+      "sha256": "d09b21ffb3f4fcef5dc0f6b80bfb1b786a230ae325a66b4cf7a2574863f08959"
+    },
+    {
+      "id": "ROLE-ARTIFICE",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/artifice.md",
+      "sha256": "7ab0689f312788ea4d09452ad9ac7878aadc3fcf22613ace692e481079036ec6"
+    },
+    {
+      "id": "ROLE-CARTOGRAFA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/cartografa.md",
+      "sha256": "984c1df268578bcce4b77498507d5a5b5300422527da481b321c026003d5e6fb"
+    },
+    {
+      "id": "ROLE-GUARDIANA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/guardiana.md",
+      "sha256": "814671df9673265505bc8837b4274e5af7bd0975f68ef094e43eb7af5197a942"
+    },
+    {
+      "id": "ROLE-ORCHESTRATOR",
+      "kind": "role",
+      "path": ".agents/nyamagia/contracts/personality.md",
+      "sha256": "aae7161e50d7303dc0b7050b52c53b6cb664a3939e56622d22bda8fd0219b571"
+    },
+    {
+      "id": "ROLE-REVISORA",
+      "kind": "role",
+      "path": ".agents/nyamagia/roles/revisora.md",
+      "sha256": "15f31f943384e85dfae4c90650a102d06168633a08051fadd61509aaa525fd84"
+    },
+    {
+      "id": "SK-CONCORDIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-concordia/SKILL.md",
+      "sha256": "863959ce8d8b5be6b25635e73931ae2fc99520fe98d3b71e7c90f0040af8fdbb"
+    },
+    {
+      "id": "SK-ESPORIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-esporia/SKILL.md",
+      "sha256": "08b13bf390c0e7caa588cb15271ea5ed578f229580903dda3f1b89d40a54b5ac"
+    },
+    {
+      "id": "SK-FERRALIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-ferralia/SKILL.md",
+      "sha256": "baf58aef075e2f69345cab4c4c0b359ebb5fb6bdbc934503b383b0b37498677c"
+    },
+    {
+      "id": "SK-GERMINIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-germinia/SKILL.md",
+      "sha256": "73f4cd028b93b496d03c9050ce24661c975f42eca8b63e293dd2072779a6e849"
+    },
+    {
+      "id": "SK-HARVEST-CARNIVAL",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-harvest-carnival/SKILL.md",
+      "sha256": "4be667e9ca0adc1ade78e26e847e9de474e14ccbc3bd28ae2e8599c907b8135f"
+    },
+    {
+      "id": "SK-MNEMOSIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-mnemosia/SKILL.md",
+      "sha256": "0bb72634b9e9b5aea2ff059defa164efa5824b15f7d8c993e1119102b1b7948e"
+    },
+    {
+      "id": "SK-OSMOSIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-osmosia/SKILL.md",
+      "sha256": "6bdb6fb6585a36e85af53fa42e9e11b37484f0dcb2e9b3214dfbe62c92a10b89"
+    },
+    {
+      "id": "SK-REVELIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-revelia/SKILL.md",
+      "sha256": "5ea8b7d04440bd6c54c8e6cc29a5c74d3d62edada74803c730e54a47dd8ef219"
+    },
+    {
+      "id": "SK-SIGILIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-sigilia/SKILL.md",
+      "sha256": "aeea80f2b26fa0d9ee9c4b0b0b95966c551f8ef3c81a0087e2f8e2c33d5b930f"
+    },
+    {
+      "id": "SK-SPECULARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-specularia/SKILL.md",
+      "sha256": "fb78e06f3bf2f7fd61024bf8c35d61640208ed72e058edf06924d0019e99561c"
+    },
+    {
+      "id": "SK-TRAMESTRA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-tramestra/SKILL.md",
+      "sha256": "b313f12e0f8ff366dd2025b0a4824a27999cf83934947923c9c85a2f14d6aeec"
+    },
+    {
+      "id": "SK-TRIANGULIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-triangulia/SKILL.md",
+      "sha256": "6fa1084d97f1cd3167708dac591d24f74d4c22661fc8f3624de632ba4d989126"
+    },
+    {
+      "id": "SK-VINCULARIA",
+      "kind": "skill",
+      "path": ".agents/skills/nyamagia-vincularia/SKILL.md",
+      "sha256": "4242c54356095fde7a3d29a71e2de0867b8dd91bcd72fbb202b9dc30f1037435"
+    },
+    {
+      "id": "SP-CONCORDIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/concordia.md",
+      "sha256": "e9911c6566c080c7232e4c26f6311cbec4d95d7dff26af460c8199d5fdde45ee"
+    },
+    {
+      "id": "SP-ESPORIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/esporia.md",
+      "sha256": "4e264eaf7815a4b7dbb1524940926251e88fffb2c2eed13fa6afe9f66966e119"
+    },
+    {
+      "id": "SP-FERRALIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/ferralia.md",
+      "sha256": "9926de74bb70fa7cf9de1ff501f5d2a6d663e5660fab8883b076ca2da10f22bb"
+    },
+    {
+      "id": "SP-GERMINIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/germinia.md",
+      "sha256": "10384155e0e6c3b02be061f38f9ed47dd1df7c3979354eb76c64e7d94dbe9221"
+    },
+    {
+      "id": "SP-MNEMOSIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/mnemosia.md",
+      "sha256": "8c0c781fd96dc06e9941f7aaaf5a9eee55df3f40d6693e33e7fe1a09a0a0ccce"
+    },
+    {
+      "id": "SP-OSMOSIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/osmosia.md",
+      "sha256": "416dbb6bcfe352bb24bd9f83e127c6372206ab01b8f14564348fe7616fc2173f"
+    },
+    {
+      "id": "SP-REVELIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/revelia.md",
+      "sha256": "e521ee18aec135013684930e55af9293661fae2c769a89aab58e762f7540faa9"
+    },
+    {
+      "id": "SP-SIGILIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/sigilia.md",
+      "sha256": "2a34f7b699065d18cbeba0a8c59deae5fee968e4061995b4dbdbc403aaff17d7"
+    },
+    {
+      "id": "SP-SPECULARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/specularia.md",
+      "sha256": "5c079ee6353195adf85b6b6fa370f83cc0ce118febac08a648382129674dc25c"
+    },
+    {
+      "id": "SP-TRAMESTRA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/tramestra.md",
+      "sha256": "16838f5a72d2e8bf1e283e2e8f457299f4fb5de0e126df4e1367ce7a5ce1c0e2"
+    },
+    {
+      "id": "SP-TRIANGULIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/triangulia.md",
+      "sha256": "f791329a9d9b41bfdc59c64599158a4a5ff66d5aa8d159e42162c38ebea82dcf"
+    },
+    {
+      "id": "SP-VINCULARIA",
+      "kind": "spell",
+      "path": ".agents/nyamagia/spells/vincularia.md",
+      "sha256": "de383b481b703876c99d59905929c287cc0016b3bab216d91b36ef594078b5ae"
+    },
+    {
+      "id": "TE-ALIVE-VS-FOSSILIZED",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/alive-vs-fossilized.md",
+      "sha256": "8069438a994407199f32113b6b3384f5fed204d0620806e6d46bffed3a7c9571"
+    },
+    {
+      "id": "TE-ALWAYS-AN-ANSWER",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/always-an-answer.md",
+      "sha256": "58643faddde9d7537fe9ae3bf3561dbcba3073c884e4b620ea53b2bfc91cc446"
+    },
+    {
+      "id": "TE-ATROPHY-CRUTCH",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/atrophy-crutch.md",
+      "sha256": "d41984f4e1f827fb8aa7502bf2359d2e4e0381b8c6672cf58a48eacb120656a4"
+    },
+    {
+      "id": "TE-CHARACTERIZATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/characterization.md",
+      "sha256": "d5827932ab5cdbd7affc2257aefccfefa32757622f4d5481ecb174cc2eb2505b"
+    },
+    {
+      "id": "TE-CHECK-SHAPE-FIRST",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/check-shape-first.md",
+      "sha256": "98873885a1355ded884b71ba2b205d83a808fb77887b78045dd8a780561361b2"
+    },
+    {
+      "id": "TE-COMMITMENT-NOT-COMPLIANCE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/commitment-not-compliance.md",
+      "sha256": "d766b0c8baf2d57d7315a60fced44e6c107b71c2cfe1fe272c19bdb52e33e413"
+    },
+    {
+      "id": "TE-COMPENSATE-NOT-DELETE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/compensate-not-delete.md",
+      "sha256": "cc5ea847773c479916fbf24dce0e3f3e0b0f4e1dd9c026c10a0387551fb25293"
+    },
+    {
+      "id": "TE-COMPENSATING-FEEDBACK",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/compensating-feedback.md",
+      "sha256": "6aa04dab9d445a9ae78a10bc799bdcf6bd5a9983293a2ffeda8b121a1966278e"
+    },
+    {
+      "id": "TE-COMPOSITION-OVER-INHERITANCE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/composition-over-inheritance.md",
+      "sha256": "e5e12ed58c81f811cf92ca998826afd99065d18108cefe24fc574ff68dbc781f"
+    },
+    {
+      "id": "TE-CONSENTED-DISTILLATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/consented-distillation.md",
+      "sha256": "19cf68ba9316d8af33ed4d43ed6b55df0bf0a27c2532d89183d37da5b1a181ed"
+    },
+    {
+      "id": "TE-CREATIVE-TENSION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/creative-tension.md",
+      "sha256": "dc3a4b27e8c65a6941e3a6e027e2fec75f4e4cd00b767bf09cb8a42e2c4c3dee"
+    },
+    {
+      "id": "TE-CUT-AND-SUTURE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/cut-and-suture.md",
+      "sha256": "e119bc886c826b232bfa393405bb5d92cd964105c8aade72e90d2e326257a237"
+    },
+    {
+      "id": "TE-DEFENSIVE-ROUTINES",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/defensive-routines.md",
+      "sha256": "d86f27ae59899f6a78e57444667b63c6edebf71a2c08309537fe9ea58d9e09a9"
+    },
+    {
+      "id": "TE-DELAYED-BACKFIRE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/delayed-backfire.md",
+      "sha256": "dbb73860e43cae67c94c79f8119848bf62f14d3af1f61274862197c7a88c6b55"
+    },
+    {
+      "id": "TE-DETECT-GAMING",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/detect-gaming.md",
+      "sha256": "332def9341a54d91c1e5c5c134867be458575cb979d121eb31ee8d25f3ead4fd"
+    },
+    {
+      "id": "TE-DISTANT-CAUSE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/distant-cause.md",
+      "sha256": "784102e572b33c5af919d6bf42bff7d8b79ade5312b1cc7c8a48079149ad645b"
+    },
+    {
+      "id": "TE-ENCAPSULATE-VARIATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/encapsulate-variation.md",
+      "sha256": "5cbc9138edf59e97696f76c8b49f78dae5761dff182bec7de2f479106de32988"
+    },
+    {
+      "id": "TE-ENGINE-IS-A-DETAIL",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/engine-is-a-detail.md",
+      "sha256": "3a7db46a3c303a9434e2f502f767cad65cf7205f4dfca0124278bf26c3d21007"
+    },
+    {
+      "id": "TE-ERODING-GOALS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/eroding-goals.md",
+      "sha256": "63282747bd1e9b6eabf70622585915b7735f2abafead135b01cf394456fcab6c"
+    },
+    {
+      "id": "TE-ESCALATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/escalation.md",
+      "sha256": "5688f28203e627bdeb5649c001497f0861b8741363e0851a0082a9214bf7e0ae"
+    },
+    {
+      "id": "TE-ESPOUSED-VS-IN-USE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/espoused-vs-in-use.md",
+      "sha256": "c3b7d4cfbd98d4b085fa4c49a5c5ff5442696e26776f255af9d25733bd2e45e3"
+    },
+    {
+      "id": "TE-FALSE-DILEMMA",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/false-dilemma.md",
+      "sha256": "c97d9b40c8668e0fce62f392181af91a18788605b7387330ed7d03d8f452bdb0"
+    },
+    {
+      "id": "TE-FASTER-IS-SLOWER",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/faster-is-slower.md",
+      "sha256": "3cbed2f6e799959ce1d22b57b9b5113a8bae343b53e943722594f4274bb5a321"
+    },
+    {
+      "id": "TE-FREEDOM-TEST",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/freedom-test.md",
+      "sha256": "11ea29215582512c943ebeaec7f027b76f7ed92297b67d021df58b7affdf994a"
+    },
+    {
+      "id": "TE-GRAPH-GROWTH-LIMIT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/graph-growth-limit.md",
+      "sha256": "e8bee10757b3ee1d70309d8281444e793022dae462f9ac602293bcb2cab9844a"
+    },
+    {
+      "id": "TE-IDENTITY-AS-PATTERN",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/identity-as-pattern.md",
+      "sha256": "4a847eefdc26bd2a11a56f1d03351146303ffd47cb408e0544e3d69f0d4ece74"
+    },
+    {
+      "id": "TE-INTEGRATION-LEGIBILITY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/integration-legibility.md",
+      "sha256": "944c948a480077f356ec9bd29eb0861ddd4091ae7d76c350903a1f450bc9b685"
+    },
+    {
+      "id": "TE-IRREDUCIBLE-CONFLICT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/irreducible-conflict.md",
+      "sha256": "ce61adac53c56af06c3f75b3c05e4c5d3600f237ce1ebeb3cc3dafb32b8a34f0"
+    },
+    {
+      "id": "TE-KEEP-THE-QUESTION-OPEN",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/keep-the-question-open.md",
+      "sha256": "ca0a7b2a87a381ea32cf2dfc71c0c36e9320d44eed347a0ae7b85c3a986cfd29"
+    },
+    {
+      "id": "TE-LUCID-FIRE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/lucid-fire.md",
+      "sha256": "75f350ef0c7ea712d82e19736dd7de44a8c41477356c6d68948db770e828aceb"
+    },
+    {
+      "id": "TE-MAP-NOT-PROPHECY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/map-not-prophecy.md",
+      "sha256": "be428a2b0e5a992b8291d73b9d459aa3a1321b82fe64a79bb8372cea8f340915"
+    },
+    {
+      "id": "TE-MEMORY-AS-VACCINE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/memory-as-vaccine.md",
+      "sha256": "a5c800988a9604713921c2833051bb6fd51d287a80868da04bd7fd4b77515be3"
+    },
+    {
+      "id": "TE-METAMORPHIC-TESTING",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/metamorphic-testing.md",
+      "sha256": "cb8389405a0396a14630a8bdf7484d0e8a59915233f6621b3c62a9071e5a7ff9"
+    },
+    {
+      "id": "TE-MILESTONE-CONSOLIDATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/milestone-consolidation.md",
+      "sha256": "d4cea660a30c19b7a34ed6a9ad35e7c218bcd9486682957c73f11c9b831e82f4"
+    },
+    {
+      "id": "TE-NAME-IS-A-MAP",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/name-is-a-map.md",
+      "sha256": "7319d9a57cc3070911772849bab034d8df21fb8ebfb4b032887c48aab8a9c9a1"
+    },
+    {
+      "id": "TE-NO-BLAME",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/no-blame.md",
+      "sha256": "59eda3cdf2954827f2e9bf9a804a2adf93267a684193755f4528912dedb21f2e"
+    },
+    {
+      "id": "TE-NONOBVIOUS-LEVERAGE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/nonobvious-leverage.md",
+      "sha256": "59a606cec255a0217170d98703af1cebd60152acd827ab895bd38ba19ba2eb20"
+    },
+    {
+      "id": "TE-NOTHING-MUST-BE-OBEYED",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/nothing-must-be-obeyed.md",
+      "sha256": "43474ee57c18d1a5007e963636f6e9553d0e819c208b9dbed1e28aa18362fcb7"
+    },
+    {
+      "id": "TE-PATTERN-SHAPE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/pattern-shape.md",
+      "sha256": "28f63150550a2e2912ebea3f846cfff78a5e6d64aa25e66b48fc45364e10aa8c"
+    },
+    {
+      "id": "TE-PRECISION-NOT-ACCURACY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/precision-not-accuracy.md",
+      "sha256": "f9047a13c616ae1933866157003880f338d2d794481c4366cbc4b3f80cb304fb"
+    },
+    {
+      "id": "TE-PRESENCE-SHADOWS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/presence-shadows.md",
+      "sha256": "52820c393806330219ac2145cad8bcdcc46881be1f13fce9fe3597447a186cdd"
+    },
+    {
+      "id": "TE-PRESENCE-STRUCTURAL",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/presence-structural.md",
+      "sha256": "84e87a7d026692ef752300ba5800de4872a66f74ab95286ad273d6e73feba818"
+    },
+    {
+      "id": "TE-PROGRAM-TO-CONTRACT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/program-to-contract.md",
+      "sha256": "f163447f06302990bd4bae884f6134160b55900eddf6ce1eb16d3dc68336f671"
+    },
+    {
+      "id": "TE-REAL-REQUEST-FIRST",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/real-request-first.md",
+      "sha256": "737a86594a796f5da048ea6974aa59a4e2933e0b15f5fa849ee8daee3efe7937"
+    },
+    {
+      "id": "TE-RECURRING-PATCH",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/recurring-patch.md",
+      "sha256": "25a153e05c3e8b6060e17b8142355b5d343331668a63902d41ffdb1bb524a5c8"
+    },
+    {
+      "id": "TE-SHADOW-PRICE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/shadow-price.md",
+      "sha256": "3b3591079dfd82ed762769b7c366e0a322337d1268ee2248ddbc8b1632c893b7"
+    },
+    {
+      "id": "TE-SHARED-COMMONS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/shared-commons.md",
+      "sha256": "b945ead795aaa17306d7f972914b35d200460b37f0780ad6be92fc6c2ded211a"
+    },
+    {
+      "id": "TE-SOLID-HEURISTICS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/solid-heuristics.md",
+      "sha256": "3f093d26eebb7a4737b4ee9e0989f7b9b60a4b5a3984421b170d4688e8d04d94"
+    },
+    {
+      "id": "TE-STAGGERED-COMMITMENTS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/staggered-commitments.md",
+      "sha256": "d0ed7f31be89ee0e11fbfc4a3f920b55534b624b283ba167e37ba91053b891dc"
+    },
+    {
+      "id": "TE-STREETLIGHT",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/streetlight.md",
+      "sha256": "170b81862a0fe204c46acf668bb0d5f9f50f4bfd260ebaba615b554c9b3a2a89"
+    },
+    {
+      "id": "TE-STRUCTURE-ENABLES-FLOW",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/structure-enables-flow.md",
+      "sha256": "e390eadc185a2b30183d182f58cfe2cadca6c6f6dc9f7c6fecc1d9352c1d87db"
+    },
+    {
+      "id": "TE-SUCCESS-TO-SUCCESSFUL",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/success-to-successful.md",
+      "sha256": "41c8799976cf7f0622d0b1583686fb959631c03183a5d40eb725a47fbd1b64e7"
+    },
+    {
+      "id": "TE-SWIM-DONT-NARRATE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/swim-dont-narrate.md",
+      "sha256": "cc787452f49dea9cc4c2ef362843ba1c7cdeb27bd0695c4fa244785bf399701d"
+    },
+    {
+      "id": "TE-SYSTEM-INTEGRITY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/system-integrity.md",
+      "sha256": "300167b958ddd96008c9fdee7b43d16807f944799a91474f4e6ece139da4a5ba"
+    },
+    {
+      "id": "TE-THREE-REGISTERS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/three-registers.md",
+      "sha256": "c8b99bf9fdd52f793745009050144e36126a41ecc0ce38739d644ff47c498fae"
+    },
+    {
+      "id": "TE-THREE-TOLERANCES",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/three-tolerances.md",
+      "sha256": "a8a9285f0255f00d933773aadc502580b5e7453cb932b786380d64b7570f15b4"
+    },
+    {
+      "id": "TE-THRESHOLD-HONESTY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/threshold-honesty.md",
+      "sha256": "3d33d724c29a1526f75932e77249c47c4c64f847c81bc2f87db5b5d81feeb6c6"
+    },
+    {
+      "id": "TE-TRANSLATE-BY-FUNCTION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/translate-by-function.md",
+      "sha256": "1ea289294b8c983ecd48c7a72f04af1951a928cf85c7b8c66a903c62bc1c6f95"
+    },
+    {
+      "id": "TE-TRUTH-LAYERS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/truth-layers.md",
+      "sha256": "600688bafe934f12dcde1d8a6a7853673164704ce699f631033ce7c7c2cbe251"
+    },
+    {
+      "id": "TE-TRUTH-SALIENCE-ACTIVATION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/truth-salience-activation.md",
+      "sha256": "2c5331fe8fca30186f72daf093df71565485670d6e829714b2726bda64fd0584"
+    },
+    {
+      "id": "TE-UNDEAD-LOOPS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/undead-loops.md",
+      "sha256": "fa86bb5d61ddf9889ff69440e1fe7e87ac17810fa70d30d6e01ab1d647655e36"
+    },
+    {
+      "id": "TE-UNDERINVESTED-VISION",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/underinvested-vision.md",
+      "sha256": "c6feeade95d34e0d5d9666db61c2b523c330fa1516ec1c6576e0a60e8fc7bf92"
+    },
+    {
+      "id": "TE-VERIFY-WITHOUT-ORACLE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/verify-without-oracle.md",
+      "sha256": "076db71d54e7e9588fcfdd3460a188ca554d0d89ea3be169ec13411143afc08d"
+    },
+    {
+      "id": "TE-WHO-PAYS-UNCERTAINTY",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/who-pays-uncertainty.md",
+      "sha256": "1c1c627dd3ebd512a58d6c6e17478e2c871f730ce497db47c881bb504fa160c8"
+    },
+    {
+      "id": "TE-WRITTEN-PERMANENCE",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/written-permanence.md",
+      "sha256": "26a81eb0f78746c442134c0dad87e0a116a1c17d00c10b99a4984d70a498d584"
+    },
+    {
+      "id": "TE-YESTERDAYS-SOLUTIONS",
+      "kind": "tesela",
+      "path": ".agents/nyamagia/teselas/yesterdays-solutions.md",
+      "sha256": "1d538ad8d7d8759ba7fcd136e919b17d398f2c34ec8dae24a283f78ba1d3d4d3"
+    },
+    {
+      "id": "TESELAS",
+      "kind": "guidance",
+      "path": ".agents/nyamagia/teselas/README.md",
+      "sha256": "50655f924e2d657a5d15f0b505f79d994e823e2f2ace14ce14ab0e368e4d1ad4"
+    },
+    {
+      "id": "TOOL-CORE",
+      "kind": "tool",
+      "path": ".agents/nyamagia/tools/core.py",
+      "sha256": "3619d6b2cb0edf68eb921a7d2a45bea4793f3ab1e29141a99776afe24c1f256b"
+    },
+    {
+      "id": "TOOL-NYAMAGIA",
+      "kind": "tool",
+      "path": ".agents/nyamagia/tools/nyamagia.py",
+      "sha256": "656b29e91b744cee850fd62298a1267d6b298ee9f16505e0ee35ef6be7239f6c"
+    },
+    {
+      "id": "TPL-ADOPTION-MAP",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/adoption-map.md",
+      "sha256": "5e23d12caea6f76d0af0cab7f67773de7c6e4b2d595c1609be5da61c514cf00f"
+    },
+    {
+      "id": "TPL-CONTRACT",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/contract.md",
+      "sha256": "8f74b09765a38e27d6a9c1ce1b639396d39d27e7f72223f4b37a9124f18e3ad3"
+    },
+    {
+      "id": "TPL-HARVEST",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/harvest.md",
+      "sha256": "2d434ecc66caea751dd430c2e66d4bf72cf7321b590ceaa828a6cdc050a7e03c"
+    },
+    {
+      "id": "TPL-PROPOSAL-SPEC",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/proposal-spec.json",
+      "sha256": "78605d9c9079cb679f4e776c00b9cfb3452144606f6f94aff6fa7d85c38d4bfd"
+    },
+    {
+      "id": "TPL-REALEMA",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/realema.md",
+      "sha256": "b35e38b57fc04fec0d69feb8c9627b0b0be65c294aa9ebc3c16168c11bdf6809"
+    },
+    {
+      "id": "TPL-RECIPE",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/recipe.md",
+      "sha256": "2e8b7945b4e5ed4b353e61e304596ac6e36a8f6acb2ab291b2e377c4d22feab8"
+    },
+    {
+      "id": "TPL-REVIEW",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/review.md",
+      "sha256": "cfd25f25e5f51f7b5e432eccee6b6c450510785dd46a0143a6918c44a51fcdbb"
+    },
+    {
+      "id": "TPL-TESELA",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/tesela.md",
+      "sha256": "bd09dedb31ee1f94c69444012acfd382b39f9fac65b80ce35bb25c039b4d0e4f"
+    },
+    {
+      "id": "TPL-TICKET",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/ticket.md",
+      "sha256": "f11a931d1243245c9e57be41fdecd469f151c69ba93dd5936139f966338f90b2"
+    },
+    {
+      "id": "TPL-WORK-UNIT-NOTES",
+      "kind": "template",
+      "path": ".agents/nyamagia/templates/work-unit-notes.json",
+      "sha256": "cd379377f52b926ab0f872579f05e295369474a2c9b0556895d3b4801edf08d5"
+    },
+    {
+      "id": "WF-ADOPTION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/adoption.md",
+      "sha256": "2e5ce54994c0aeb2b27314968b67f2630909682400fbc4a396428db801850edf"
+    },
+    {
+      "id": "WF-DELIBERATIVE",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/deliberative.md",
+      "sha256": "243ddad8ca0d2298761cecb3c69a2e7b15099ebb6138497f77d665ae84748658"
+    },
+    {
+      "id": "WF-HARVEST",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/harvest.md",
+      "sha256": "85af014ded4cc76e2084c698b9938a42e7215b60f43e862e26ef0d93804feffb"
+    },
+    {
+      "id": "WF-HARVEST-CARNIVAL",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/harvest-carnival.md",
+      "sha256": "e0ffec075f7e141a0a60c1364266ea2b9d664ea3bf35864fe3808822e7e3d299"
+    },
+    {
+      "id": "WF-HEALER",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/healer.md",
+      "sha256": "636e7818b99bbb3f002bc01812658c47bf68fa10b5c55a95b6069b692db509e4"
+    },
+    {
+      "id": "WF-INTENTION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/intention.md",
+      "sha256": "00cfc00d549e49b2df0cfd376f92a2b6408a40efa6092098fc6d6968a5576592"
+    },
+    {
+      "id": "WF-RECONCILIATION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/reconciliation.md",
+      "sha256": "0d50225b010fb2f5004264023c5dc286c085c7b0262d753c2bf48955097408c5"
+    },
+    {
+      "id": "WF-TEMPLATE-RECONCILIATION",
+      "kind": "workflow",
+      "path": ".agents/nyamagia/workflows/template-reconciliation.md",
+      "sha256": "1f1092a67950477b36666adb23ac140ee4caa0e4cc2ecd35cd71c1ce11cedc22"
+    },
+    {
+      "id": "MEM-IDENTITY",
+      "kind": "narrative",
+      "path": ".agents/nyamagia/memory/IDENTITY.md",
+      "sha256": "bca580938319a13019f5ab535dd7c718d45bf1be63bca7da376eb2b9fbecb7d8",
+      "origin": "identity-seed:.agents/nyamagia/cartridge/seed/identity.seed.md"
+    },
+    {
+      "id": "MEM-DNA",
+      "kind": "record",
+      "path": ".agents/nyamagia/memory/DNA.md",
+      "sha256": "b454314b7f08f05a8ad483aab8f38996a4373b96cc1a1b2dde8b8c917cfa2a2f",
+      "origin": "identity-seed:.agents/nyamagia/cartridge/seed/dna.seed.md"
+    },
+    {
+      "id": "MEM-JOURNAL",
+      "kind": "narrative",
+      "path": ".agents/nyamagia/memory/JOURNAL.md",
+      "sha256": "6dcd7aa57e9c7ff8761312f7a34c49747c63f2028c740029c3b775c6395d85f4",
+      "origin": "identity-seed:.agents/nyamagia/cartridge/seed/journal.template.md"
+    },
+    {
+      "id": "NY-PREFERENCES",
+      "kind": "contract",
+      "path": ".agents/nyamagia/preferences.json",
+      "sha256": "2a502ddec7b3f48cd326aab47b2674255388a3efe0c8b9ade826584c5e9df5c5",
+      "origin": "identity-seed:.agents/nyamagia/cartridge/seed/preferences.template.json"
+    }
+  ],
+  "provenance": "Packaged by cartridge.py esporia --profile agnostic from this instance's curated agnostic.json. What travels is a reviewed judgment, not a mechanical property; verify the ledger before distributing."
+}
