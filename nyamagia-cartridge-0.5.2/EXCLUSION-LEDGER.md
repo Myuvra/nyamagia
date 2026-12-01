@@ -1,6 +1,6 @@
 # Cartridge exclusion ledger
 
-Cartridge **nyamagia 0.5.1** · 144 nodes (4 identity-seed templates + the agnostic method deck).
+Cartridge **nyamagia 0.5.2** · 146 nodes (4 identity-seed templates + the agnostic method deck).
 
 Nairalia's identity travels as a canonical OFFERED SEED (base templates, not lived history): `MEM-IDENTITY`, `MEM-DNA`, `MEM-JOURNAL`, `NY-PREFERENCES`. The deck is hers; the receiving repo adopts, renames or sets it aside.
 

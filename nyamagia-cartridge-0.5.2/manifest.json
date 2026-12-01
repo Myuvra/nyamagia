@@ -1,399 +1,21 @@
 {
   "schema": "nyamagia.cartridge-manifest/v1",
   "name": "nyamagia",
-  "version": "0.5.1",
-  "profile": "seed",
+  "version": "0.5.2",
+  "profile": "agnostic",
   "generated": "2026-11-30",
-  "spec_sha256": "f9b915a7c6e5009d4a6955ec832311eb454a3558b4210d442bc42be128fbace9",
+  "spec_sha256": "ba24796f9964eb26158b973ec8408a33b0e880f0b8029ff155a12945708d655d",
   "counts": {
-    "included": 258,
+    "included": 146,
     "substituted": 4,
     "missing": 0,
-    "inactive": 0
+    "inactive": 2
   },
   "license_files": [
     "LICENSE",
     "NOTICE.md"
   ],
   "nodes": [
-    {
-      "id": "AD-CODEX-ARCHIVISTA",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-archivista.toml",
-      "sha256": "5b0cc7ef5c90c1a1e492124898ec4a8510ddc90d850fcd173535f4a0facb5948"
-    },
-    {
-      "id": "AD-CODEX-ARQUITECTA",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-arquitecta.toml",
-      "sha256": "d660de7832502f36b20840c8a020269c5366133c1ab318b1008c7e6dba301d7d"
-    },
-    {
-      "id": "AD-CODEX-ARTIFICE",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-artifice.toml",
-      "sha256": "a411d7d0b586c4a0348aec00fcb7caeb56f06f083b2d12d6fe37788b0c5d9a17"
-    },
-    {
-      "id": "AD-CODEX-CARTOGRAFA",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-cartografa.toml",
-      "sha256": "8d8bdac1f65ad7d7005b0b3b8573496054c9d49314c000559042a89ecba9d63e"
-    },
-    {
-      "id": "AD-CODEX-GUARDIANA",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-guardiana.toml",
-      "sha256": "d1d0c821c15e614940bb04bfe166c248d534528d5209c96a9ea161d654fb004a"
-    },
-    {
-      "id": "AD-CODEX-REVISORA",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-revisora.toml",
-      "sha256": "b174229fe55d1a5d7cd41e4ef774c4d2b97085ac1c8c791f49ab74c66328b39b"
-    },
-    {
-      "id": "AD-CODEX-SAVIA",
-      "kind": "adapter",
-      "path": ".codex/agents/nyamagia-savia.toml",
-      "sha256": "3764e638eaf401b41efe9937672a783d895f732d6956d0c319d3fea282ae47b8"
-    },
-    {
-      "id": "AN-CLAUDE-ASPNET-ENDPOINT",
-      "kind": "adapter",
-      "path": ".claude/skills/aspnet-endpoint/SKILL.md",
-      "sha256": "1f4997016f66a7662fde091e19bf44d915c69e4a1fddb9e0e1fcbaa3fc6884e2"
-    },
-    {
-      "id": "AN-CLAUDE-ASPNET-ENDPOINT-EN",
-      "kind": "translation",
-      "path": ".claude/skills/aspnet-endpoint/SKILL.en.md",
-      "sha256": "36df5bbc9b1c12a1bf021ebe2041bba43239097417f4db4bdb10c17e4360470f"
-    },
-    {
-      "id": "AN-CLAUDE-BUG-REPRODUCER",
-      "kind": "adapter",
-      "path": ".claude/skills/bug-reproducer/SKILL.md",
-      "sha256": "7e9d4d35241452e6bcbdf98accd3a5fe1262270d4e884f9ba14115c15599c0fe"
-    },
-    {
-      "id": "AN-CLAUDE-BUG-REPRODUCER-EN",
-      "kind": "translation",
-      "path": ".claude/skills/bug-reproducer/SKILL.en.md",
-      "sha256": "54d6d16582ed9b57a8ed2f970eed616e5e0c4f83193cab867add63cd426dae44"
-    },
-    {
-      "id": "AN-CLAUDE-CONVENTIONS-EXTRACTOR",
-      "kind": "adapter",
-      "path": ".claude/skills/conventions-extractor/SKILL.md",
-      "sha256": "ee7096cf2346c334534aabd4a14fd2a72864217ed652278d4ded8e0d40d0358c"
-    },
-    {
-      "id": "AN-CLAUDE-CONVENTIONS-EXTRACTOR-EN",
-      "kind": "translation",
-      "path": ".claude/skills/conventions-extractor/SKILL.en.md",
-      "sha256": "68e7aa8152858336bdf672be9b3d2e7180ed699ab65406d98c8467777370d28a"
-    },
-    {
-      "id": "AN-CLAUDE-DEPENDENCY-UPGRADE",
-      "kind": "adapter",
-      "path": ".claude/skills/dependency-upgrade/SKILL.md",
-      "sha256": "b34bd247502675c5ea25d582bc77df80356b725fe7e6db9276f996b676b6271c"
-    },
-    {
-      "id": "AN-CLAUDE-DEPENDENCY-UPGRADE-EN",
-      "kind": "translation",
-      "path": ".claude/skills/dependency-upgrade/SKILL.en.md",
-      "sha256": "aa5074cbfc6ed253cb4298106947eba1ae4361f2328d0712b0eaad41bee13e28"
-    },
-    {
-      "id": "AN-CLAUDE-DOC-SYNC",
-      "kind": "adapter",
-      "path": ".claude/skills/doc-sync/SKILL.md",
-      "sha256": "3425fc71c0c3615fb5adc558fae67f7526fc1e0c13498905fd56fa6cfae2b2c7"
-    },
-    {
-      "id": "AN-CLAUDE-DOC-SYNC-EN",
-      "kind": "translation",
-      "path": ".claude/skills/doc-sync/SKILL.en.md",
-      "sha256": "2bfe2736fe29872e07dfbac7fb07dba3eb8f3e2cb0ce5bff60bf7121e0b3db2b"
-    },
-    {
-      "id": "AN-CLAUDE-EF-MIGRATION",
-      "kind": "adapter",
-      "path": ".claude/skills/ef-migration/SKILL.md",
-      "sha256": "a83ba574ef0a9db028d08bc0267bd1955929ae5c46de7c53a3b13ca9797dcd29"
-    },
-    {
-      "id": "AN-CLAUDE-EF-MIGRATION-EN",
-      "kind": "translation",
-      "path": ".claude/skills/ef-migration/SKILL.en.md",
-      "sha256": "1db0d1b11a5807ba2b76d06e7b33f5b9b262bc17ba8611de664c0cf61597dd62"
-    },
-    {
-      "id": "AN-CLAUDE-EPIC-PROMOTE",
-      "kind": "adapter",
-      "path": ".claude/skills/epic-promote/SKILL.md",
-      "sha256": "0abfd378cdd80b9c18fd994ba1169b2f0f68a4294f54ef5d11bc18c50fa08a4e"
-    },
-    {
-      "id": "AN-CLAUDE-EPIC-PROMOTE-EN",
-      "kind": "translation",
-      "path": ".claude/skills/epic-promote/SKILL.en.md",
-      "sha256": "782d075f9f6461990a915acf782ec6556bc44582c59b23108715580df568a03f"
-    },
-    {
-      "id": "AN-CLAUDE-EVENTUOUS-AGGREGATE",
-      "kind": "adapter",
-      "path": ".claude/skills/eventuous-aggregate/SKILL.md",
-      "sha256": "838c387506d51dc6721b52319088e758a8387b8698537e84a3f405906a28a527"
-    },
-    {
-      "id": "AN-CLAUDE-EVENTUOUS-AGGREGATE-EN",
-      "kind": "translation",
-      "path": ".claude/skills/eventuous-aggregate/SKILL.en.md",
-      "sha256": "c3bec67094c031c6c812ccb22731c46dd5f54ac09f5c54cb41b909d0e3de82ee"
-    },
-    {
-      "id": "AN-CLAUDE-FLAKY-TEST-STABILIZER",
-      "kind": "adapter",
-      "path": ".claude/skills/flaky-test-stabilizer/SKILL.md",
-      "sha256": "ee1434b490c558991aa8df64e9761185724948fde73bb166265c9e93d69c0961"
-    },
-    {
-      "id": "AN-CLAUDE-FLAKY-TEST-STABILIZER-EN",
-      "kind": "translation",
-      "path": ".claude/skills/flaky-test-stabilizer/SKILL.en.md",
-      "sha256": "fd4826210a1122b7e09c193b8b7c65ef541823dff42e601f738409ff86e58538"
-    },
-    {
-      "id": "AN-CLAUDE-NULLABLE-HYGIENE",
-      "kind": "adapter",
-      "path": ".claude/skills/nullable-hygiene/SKILL.md",
-      "sha256": "ed96fafa0a19cb166fa35af5e3e03bb2cf2e039656fcb42b8a7bcd541f674285"
-    },
-    {
-      "id": "AN-CLAUDE-SAFE-RENAME",
-      "kind": "adapter",
-      "path": ".claude/skills/safe-rename/SKILL.md",
-      "sha256": "0611a03ef9c6a0059bd013df380d3b5217c0d31f8fbf20661a0498a4bfbe8be5"
-    },
-    {
-      "id": "AN-CLAUDE-SAFE-RENAME-EN",
-      "kind": "translation",
-      "path": ".claude/skills/safe-rename/SKILL.en.md",
-      "sha256": "e7b1de872d9b1b73bbc63786b9095cafd1c25a2239d80e54c0bf252954fc0a1a"
-    },
-    {
-      "id": "AN-CLAUDE-SECURITY-REVIEW",
-      "kind": "adapter",
-      "path": ".claude/skills/security-review/SKILL.md",
-      "sha256": "e389a3bcce5e2e937e5fc5a8a1c6411e63c5e7cc6dcb7ae397da3500b7f0dd1e"
-    },
-    {
-      "id": "AN-CLAUDE-SECURITY-REVIEW-EN",
-      "kind": "translation",
-      "path": ".claude/skills/security-review/SKILL.en.md",
-      "sha256": "fa362c016ed43ab6e0db7852192bcc96121268e8215e30a424ebe0e043325b2e"
-    },
-    {
-      "id": "AN-CLAUDE-SKILL-AUTHOR",
-      "kind": "adapter",
-      "path": ".claude/skills/skill-author/SKILL.md",
-      "sha256": "1213ec86dd4ad337e98d5a55c15e50ce7b91dfc32a2ffc94498dab06f17a405b"
-    },
-    {
-      "id": "AN-CLAUDE-SKILL-AUTHOR-EN",
-      "kind": "translation",
-      "path": ".claude/skills/skill-author/SKILL.en.md",
-      "sha256": "d896e581d6576aa04907cf8f9b7e446e638f7db9a66128dba3b3a8bc28d716c0"
-    },
-    {
-      "id": "AN-CLAUDE-SYNC-AND-VERIFY",
-      "kind": "adapter",
-      "path": ".claude/skills/sync-and-verify/SKILL.md",
-      "sha256": "ddb8c4780d8393464996b96c4a9ccd2634ce9dfd39fb892741bfe59c622c77f3"
-    },
-    {
-      "id": "AN-CLAUDE-SYNC-AND-VERIFY-EN",
-      "kind": "translation",
-      "path": ".claude/skills/sync-and-verify/SKILL.en.md",
-      "sha256": "72e3f37796481df550b6d0357944df1237271218a5310ae3c04443a0c547d146"
-    },
-    {
-      "id": "AN-CLAUDE-TEST-AUTHOR",
-      "kind": "adapter",
-      "path": ".claude/skills/test-author/SKILL.md",
-      "sha256": "863843885ff63546f17062c80a37507226f2d93e6780b3672516e2cb59134eb0"
-    },
-    {
-      "id": "AN-CLAUDE-TEST-AUTHOR-EN",
-      "kind": "translation",
-      "path": ".claude/skills/test-author/SKILL.en.md",
-      "sha256": "4fe88372f8f142a683b015c5026c2f73c7f264b1e8da85db396d577b2d34ee4d"
-    },
-    {
-      "id": "AN-SK-ASPNET-ENDPOINT",
-      "kind": "skill",
-      "path": ".agents/skills/aspnet-endpoint/SKILL.md",
-      "sha256": "1f4997016f66a7662fde091e19bf44d915c69e4a1fddb9e0e1fcbaa3fc6884e2"
-    },
-    {
-      "id": "AN-SK-ASPNET-ENDPOINT-EN",
-      "kind": "translation",
-      "path": ".agents/skills/aspnet-endpoint/SKILL.en.md",
-      "sha256": "36df5bbc9b1c12a1bf021ebe2041bba43239097417f4db4bdb10c17e4360470f"
-    },
-    {
-      "id": "AN-SK-BUG-REPRODUCER",
-      "kind": "skill",
-      "path": ".agents/skills/bug-reproducer/SKILL.md",
-      "sha256": "7e9d4d35241452e6bcbdf98accd3a5fe1262270d4e884f9ba14115c15599c0fe"
-    },
-    {
-      "id": "AN-SK-BUG-REPRODUCER-EN",
-      "kind": "translation",
-      "path": ".agents/skills/bug-reproducer/SKILL.en.md",
-      "sha256": "54d6d16582ed9b57a8ed2f970eed616e5e0c4f83193cab867add63cd426dae44"
-    },
-    {
-      "id": "AN-SK-CONVENTIONS-EXTRACTOR",
-      "kind": "skill",
-      "path": ".agents/skills/conventions-extractor/SKILL.md",
-      "sha256": "a4939a4477805785ab17e8611c6c9a8d87a2bf40d9e6207f9813e2aa11711b6a"
-    },
-    {
-      "id": "AN-SK-CONVENTIONS-EXTRACTOR-EN",
-      "kind": "translation",
-      "path": ".agents/skills/conventions-extractor/SKILL.en.md",
-      "sha256": "931c274a79c22dd4a7183e51684551aef2ec7e9f21c415b89bba81a84f425c41"
-    },
-    {
-      "id": "AN-SK-DEPENDENCY-UPGRADE",
-      "kind": "skill",
-      "path": ".agents/skills/dependency-upgrade/SKILL.md",
-      "sha256": "b34bd247502675c5ea25d582bc77df80356b725fe7e6db9276f996b676b6271c"
-    },
-    {
-      "id": "AN-SK-DEPENDENCY-UPGRADE-EN",
-      "kind": "translation",
-      "path": ".agents/skills/dependency-upgrade/SKILL.en.md",
-      "sha256": "aa5074cbfc6ed253cb4298106947eba1ae4361f2328d0712b0eaad41bee13e28"
-    },
-    {
-      "id": "AN-SK-DOC-SYNC",
-      "kind": "skill",
-      "path": ".agents/skills/doc-sync/SKILL.md",
-      "sha256": "3425fc71c0c3615fb5adc558fae67f7526fc1e0c13498905fd56fa6cfae2b2c7"
-    },
-    {
-      "id": "AN-SK-DOC-SYNC-EN",
-      "kind": "translation",
-      "path": ".agents/skills/doc-sync/SKILL.en.md",
-      "sha256": "2bfe2736fe29872e07dfbac7fb07dba3eb8f3e2cb0ce5bff60bf7121e0b3db2b"
-    },
-    {
-      "id": "AN-SK-EF-MIGRATION",
-      "kind": "skill",
-      "path": ".agents/skills/ef-migration/SKILL.md",
-      "sha256": "a83ba574ef0a9db028d08bc0267bd1955929ae5c46de7c53a3b13ca9797dcd29"
-    },
-    {
-      "id": "AN-SK-EF-MIGRATION-EN",
-      "kind": "translation",
-      "path": ".agents/skills/ef-migration/SKILL.en.md",
-      "sha256": "1db0d1b11a5807ba2b76d06e7b33f5b9b262bc17ba8611de664c0cf61597dd62"
-    },
-    {
-      "id": "AN-SK-EPIC-PROMOTE",
-      "kind": "adapter",
-      "path": ".agents/skills/epic-promote/SKILL.md",
-      "sha256": "f7219ce67509f1b01d46b42c0a2661edf3861a9a610ccd2e6917548d3674e8be"
-    },
-    {
-      "id": "AN-SK-EVENTUOUS-AGGREGATE",
-      "kind": "skill",
-      "path": ".agents/skills/eventuous-aggregate/SKILL.md",
-      "sha256": "838c387506d51dc6721b52319088e758a8387b8698537e84a3f405906a28a527"
-    },
-    {
-      "id": "AN-SK-EVENTUOUS-AGGREGATE-EN",
-      "kind": "translation",
-      "path": ".agents/skills/eventuous-aggregate/SKILL.en.md",
-      "sha256": "c3bec67094c031c6c812ccb22731c46dd5f54ac09f5c54cb41b909d0e3de82ee"
-    },
-    {
-      "id": "AN-SK-FLAKY-TEST-STABILIZER",
-      "kind": "skill",
-      "path": ".agents/skills/flaky-test-stabilizer/SKILL.md",
-      "sha256": "ee1434b490c558991aa8df64e9761185724948fde73bb166265c9e93d69c0961"
-    },
-    {
-      "id": "AN-SK-FLAKY-TEST-STABILIZER-EN",
-      "kind": "translation",
-      "path": ".agents/skills/flaky-test-stabilizer/SKILL.en.md",
-      "sha256": "fd4826210a1122b7e09c193b8b7c65ef541823dff42e601f738409ff86e58538"
-    },
-    {
-      "id": "AN-SK-NULLABLE-HYGIENE",
-      "kind": "adapter",
-      "path": ".agents/skills/nullable-hygiene/SKILL.md",
-      "sha256": "22093d34a6387188bc42639763fa3321d904d509e66616c2d54a75106929ebe3"
-    },
-    {
-      "id": "AN-SK-SAFE-RENAME",
-      "kind": "skill",
-      "path": ".agents/skills/safe-rename/SKILL.md",
-      "sha256": "0611a03ef9c6a0059bd013df380d3b5217c0d31f8fbf20661a0498a4bfbe8be5"
-    },
-    {
-      "id": "AN-SK-SAFE-RENAME-EN",
-      "kind": "translation",
-      "path": ".agents/skills/safe-rename/SKILL.en.md",
-      "sha256": "e7b1de872d9b1b73bbc63786b9095cafd1c25a2239d80e54c0bf252954fc0a1a"
-    },
-    {
-      "id": "AN-SK-SECURITY-REVIEW",
-      "kind": "skill",
-      "path": ".agents/skills/security-review/SKILL.md",
-      "sha256": "e389a3bcce5e2e937e5fc5a8a1c6411e63c5e7cc6dcb7ae397da3500b7f0dd1e"
-    },
-    {
-      "id": "AN-SK-SECURITY-REVIEW-EN",
-      "kind": "translation",
-      "path": ".agents/skills/security-review/SKILL.en.md",
-      "sha256": "fa362c016ed43ab6e0db7852192bcc96121268e8215e30a424ebe0e043325b2e"
-    },
-    {
-      "id": "AN-SK-SKILL-AUTHOR",
-      "kind": "skill",
-      "path": ".agents/skills/skill-author/SKILL.md",
-      "sha256": "1213ec86dd4ad337e98d5a55c15e50ce7b91dfc32a2ffc94498dab06f17a405b"
-    },
-    {
-      "id": "AN-SK-SKILL-AUTHOR-EN",
-      "kind": "translation",
-      "path": ".agents/skills/skill-author/SKILL.en.md",
-      "sha256": "d896e581d6576aa04907cf8f9b7e446e638f7db9a66128dba3b3a8bc28d716c0"
-    },
-    {
-      "id": "AN-SK-SYNC-AND-VERIFY",
-      "kind": "adapter",
-      "path": ".agents/skills/sync-and-verify/SKILL.md",
-      "sha256": "40de1052db122ae222c4436afdb0e2a3ba2137a81233f87bd98b64a559dd30c0"
-    },
-    {
-      "id": "AN-SK-TEST-AUTHOR",
-      "kind": "skill",
-      "path": ".agents/skills/test-author/SKILL.md",
-      "sha256": "863843885ff63546f17062c80a37507226f2d93e6780b3672516e2cb59134eb0"
-    },
-    {
-      "id": "AN-SK-TEST-AUTHOR-EN",
-      "kind": "translation",
-      "path": ".agents/skills/test-author/SKILL.en.md",
-      "sha256": "4fe88372f8f142a683b015c5026c2f73c7f264b1e8da85db396d577b2d34ee4d"
-    },
     {
       "id": "CO-BRIDGE",
       "kind": "contract",
@@ -405,12 +27,6 @@
       "kind": "contract",
       "path": ".agents/nyamagia/contracts/evolution.md",
       "sha256": "ccbf079a5119fe1acdea238bc80358b7a2b21447339d8ef9a38599deeb2c1fe5"
-    },
-    {
-      "id": "CO-PHILOSOPHY",
-      "kind": "contract",
-      "path": ".agents/nyamagia/contracts/philosophy.md",
-      "sha256": "ee882792c613ca820e0da8cdeaeffbb0a0d2eb84927a167f3fb37bda596c49b0"
     },
     {
       "id": "CO-PRIVACY",
@@ -455,18 +71,6 @@
       "sha256": "3b47d2adde22125aa8fd37c7360b5fa7f293c9f316403b07501d2e4cf6bf40e0"
     },
     {
-      "id": "NY-INDEX",
-      "kind": "index",
-      "path": ".agents/nyamagia/INDEX.md",
-      "sha256": "df8516a2d51077f2981224679b55e9aba69d61cb7ea35f9fdbca39a44b552aa4"
-    },
-    {
-      "id": "RE-CHARACTER-INSTANCE-PORTABLE",
-      "kind": "realema",
-      "path": ".agents/nyamagia/realemas/character-instance-portable.md",
-      "sha256": "fd604f39e006867d0020a11a88dd30f8b66c16565eae4a5362bff10a43fb276b"
-    },
-    {
       "id": "RE-OBSERVATION-NOT-INCORPORATION",
       "kind": "realema",
       "path": ".agents/nyamagia/realemas/observation-not-incorporation.md",
@@ -479,16 +83,16 @@
       "sha256": "b129b4f52df7d19274b5447af24d6067af7afb0dc26d4d7c4305e00ce6d4b91a"
     },
     {
-      "id": "RE-SITUATED-CONTINUITY",
-      "kind": "realema",
-      "path": ".agents/nyamagia/realemas/situated-continuity.md",
-      "sha256": "7e6dcdef42fb3ab96dd757fed24202597956d0fb2ed38fc5745264be7bf169d8"
-    },
-    {
       "id": "RE-SYSTEMS-THINKING",
       "kind": "realema",
       "path": ".agents/nyamagia/realemas/systems-thinking.md",
       "sha256": "ee731aa9938568f2a2e018fe6046bd56ad06ef748511612a7048e5bb3f381880"
+    },
+    {
+      "id": "RK-CONFIG",
+      "kind": "tool",
+      "path": "scripts/roadmap-kit-config.psm1",
+      "sha256": "55dee360710588eb7a0cc7a989e512fca011ebfb5d35fbefb39f121b3299470c"
     },
     {
       "id": "RK-CONTRACT",
@@ -497,64 +101,10 @@
       "sha256": "dfb661ea3f577e1bf18cd1b5848a750e91e73687215b72e62b2b1b45bffc5e7d"
     },
     {
-      "id": "RK-ROLE-ARCHIVIST",
-      "kind": "role",
-      "path": ".agents/roles/archivist.md",
-      "sha256": "99475b3e33cf368b40577e082fd1a2616be574acd262d3c65eeafa5960a020ea"
-    },
-    {
-      "id": "RK-ROLE-GUIDE",
-      "kind": "guidance",
-      "path": ".agents/roles/README.md",
-      "sha256": "bddb78b26f2083cb480821022fc90c1a19c0644212f14b79c3aa6d2e5cbe38ef"
-    },
-    {
-      "id": "RK-ROLE-IMPLEMENTER",
-      "kind": "role",
-      "path": ".agents/roles/implementer.md",
-      "sha256": "2336d9577e17535555ced274655acd298eed0a3e5119c7d472fadb383b07a021"
-    },
-    {
-      "id": "RK-ROLE-PORTFOLIO-CURATOR",
-      "kind": "role",
-      "path": ".agents/roles/portfolio-curator.md",
-      "sha256": "90c4f0615e60f3fbf1eefd206d8acbaf7348c8aa14d5274e5cbbc4ff33152359"
-    },
-    {
-      "id": "RK-ROLE-RESEARCHER",
-      "kind": "role",
-      "path": ".agents/roles/researcher.md",
-      "sha256": "7125cffe7796fd0997d015736800fd736408d5ac8711dc78c00f6d49316b5d7b"
-    },
-    {
-      "id": "RK-ROLE-VERIFIER",
-      "kind": "role",
-      "path": ".agents/roles/verifier.md",
-      "sha256": "8d2f7c091f4569420a2988da8b315914380d0db118842ce89196914d0ced6f3d"
-    },
-    {
-      "id": "RK-SK-ROADMAP-CLOSE",
-      "kind": "skill",
-      "path": ".kerberos/skills/roadmap-close/SKILL.md",
-      "sha256": "fda58e92c6c286a93669822043ade199e8efab3e82e22de945ac57ea49aa5031"
-    },
-    {
-      "id": "RK-SK-ROADMAP-EXECUTE",
-      "kind": "skill",
-      "path": ".kerberos/skills/roadmap-execute/SKILL.md",
-      "sha256": "359c3d2ea6e7ba4ede04ebdc86f842e6be55ff0370c6cbc528ca6cbcf30ed2d3"
-    },
-    {
-      "id": "RK-SK-ROADMAP-TRIAGE",
-      "kind": "skill",
-      "path": ".kerberos/skills/roadmap-triage/SKILL.md",
-      "sha256": "b24f3212a3f9eda0949fe4f3cba2846c9da6b9f067a89b20a163ff27f9b2d652"
-    },
-    {
-      "id": "RK-SK-ROADMAP-VERIFY",
-      "kind": "skill",
-      "path": ".kerberos/skills/roadmap-verify/SKILL.md",
-      "sha256": "15547a9ad60f37ce995b0be2ff1fab70117ed1d3bea42b3fdd368b165577fd0e"
+      "id": "RK-DOCS-TOOL",
+      "kind": "tool",
+      "path": "scripts/docs.ps1",
+      "sha256": "e9ec8549986ebc9c708e116060c9bbbc88f435936d3c13bbc4c8de0b2faf769a"
     },
     {
       "id": "RK-TOOL",
@@ -653,22 +203,10 @@
       "sha256": "863959ce8d8b5be6b25635e73931ae2fc99520fe98d3b71e7c90f0040af8fdbb"
     },
     {
-      "id": "SK-CONSECRALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-consecralia/SKILL.md",
-      "sha256": "ed5c1bbc05c1157d35f9a3e8e71bb5a0ca4ed69d5caff12323659fe3eabbd7bc"
-    },
-    {
       "id": "SK-ESPORIA",
       "kind": "skill",
       "path": ".agents/skills/nyamagia-esporia/SKILL.md",
       "sha256": "08b13bf390c0e7caa588cb15271ea5ed578f229580903dda3f1b89d40a54b5ac"
-    },
-    {
-      "id": "SK-ESTRATIGRAFIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-estratigrafia/SKILL.md",
-      "sha256": "f37ebeb8cab06506ae926c95dc0c719341886ab332e305a47fdb57d4affbcce6"
     },
     {
       "id": "SK-FERRALIA",
@@ -677,28 +215,10 @@
       "sha256": "baf58aef075e2f69345cab4c4c0b359ebb5fb6bdbc934503b383b0b37498677c"
     },
     {
-      "id": "SK-FIRMALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-firmalia/SKILL.md",
-      "sha256": "b038b5f5e01cc0ac3ecb43880dc96baba7d2cb6dfb019ead9c2b09d3db8b8d1d"
-    },
-    {
       "id": "SK-GERMINIA",
       "kind": "skill",
       "path": ".agents/skills/nyamagia-germinia/SKILL.md",
       "sha256": "73f4cd028b93b496d03c9050ce24661c975f42eca8b63e293dd2072779a6e849"
-    },
-    {
-      "id": "SK-GLOSARIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-glosaria/SKILL.md",
-      "sha256": "eebff162e839c992e86e536ecc89d420e677d2430c402791519c4f782d8eb13b"
-    },
-    {
-      "id": "SK-GREGARIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-gregaria/SKILL.md",
-      "sha256": "10ea3e0315c62846a66e8351e38e553dbc72871e53f52ac5daf1b899eab58b42"
     },
     {
       "id": "SK-HARVEST-CARNIVAL",
@@ -707,64 +227,16 @@
       "sha256": "4be667e9ca0adc1ade78e26e847e9de474e14ccbc3bd28ae2e8599c907b8135f"
     },
     {
-      "id": "SK-MATRICIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-matricia/SKILL.md",
-      "sha256": "12aaae6ec5462ff55287738627e556a3fc2e44bd5fa878ab3d2fd7131d1d98f4"
-    },
-    {
-      "id": "SK-METABOLIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-metabolia/SKILL.md",
-      "sha256": "bab007bb2dd7ee36f1852f92290863459b9bd8ea3303603d91bf0a2684ad6a8a"
-    },
-    {
       "id": "SK-MNEMOSIA",
       "kind": "skill",
       "path": ".agents/skills/nyamagia-mnemosia/SKILL.md",
       "sha256": "0bb72634b9e9b5aea2ff059defa164efa5824b15f7d8c993e1119102b1b7948e"
     },
     {
-      "id": "SK-MORALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-moralia/SKILL.md",
-      "sha256": "d0ff87b84ad3733a9b8cbbb8ba8fddd8131a42fd5acf8c78ebc1ce4fd1aafba5"
-    },
-    {
-      "id": "SK-NEXALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-nexalia/SKILL.md",
-      "sha256": "d81aff8ffa400d9afed44354f414aee9fd135f6d612b771bf188ec12301c15da"
-    },
-    {
-      "id": "SK-NIHILARIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-nihilaria/SKILL.md",
-      "sha256": "66bf17ab4e457a5942821af62d0fe52eeb5810b6d2ea05d9bed4f8c007d624f8"
-    },
-    {
-      "id": "SK-NOMINALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-nominalia/SKILL.md",
-      "sha256": "3f4e4b560e4abcbb14d17576bc0a76d195bab243fbbdcf663c42302dc64264ac"
-    },
-    {
       "id": "SK-OSMOSIA",
       "kind": "skill",
       "path": ".agents/skills/nyamagia-osmosia/SKILL.md",
       "sha256": "6bdb6fb6585a36e85af53fa42e9e11b37484f0dcb2e9b3214dfbe62c92a10b89"
-    },
-    {
-      "id": "SK-PORTALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-portalia/SKILL.md",
-      "sha256": "b84f5b0df1f924379ba3d9440e0cd3946fb7599581ad7462522c4c7b37a5b992"
-    },
-    {
-      "id": "SK-PROBALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-probalia/SKILL.md",
-      "sha256": "e004c3e77f159424bb7a6ae4a1071abc0b5e64002b64029dd3429ab094fa4d72"
     },
     {
       "id": "SK-REVELIA",
@@ -797,28 +269,10 @@
       "sha256": "6fa1084d97f1cd3167708dac591d24f74d4c22661fc8f3624de632ba4d989126"
     },
     {
-      "id": "SK-VESTIGIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-vestigia/SKILL.md",
-      "sha256": "fe70df4c48a73a9a1028372dcc424052c5e59f58514d34d3f6e65f6a1dd7b2df"
-    },
-    {
-      "id": "SK-VIGILARIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-vigilaria/SKILL.md",
-      "sha256": "4222e7d7cae1fc3853676ed830a40503a1a7ed21335ad73a17e9b653e4e160bd"
-    },
-    {
       "id": "SK-VINCULARIA",
       "kind": "skill",
       "path": ".agents/skills/nyamagia-vincularia/SKILL.md",
       "sha256": "4242c54356095fde7a3d29a71e2de0867b8dd91bcd72fbb202b9dc30f1037435"
-    },
-    {
-      "id": "SK-VIRIDALIA",
-      "kind": "skill",
-      "path": ".agents/skills/nyamagia-viridalia/SKILL.md",
-      "sha256": "a4653c0d35191c76424e51d9adedb338143f3b46f952a481778911a0681c6ddb"
     },
     {
       "id": "SP-CONCORDIA",
@@ -827,22 +281,10 @@
       "sha256": "e9911c6566c080c7232e4c26f6311cbec4d95d7dff26af460c8199d5fdde45ee"
     },
     {
-      "id": "SP-CONSECRALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/consecralia.md",
-      "sha256": "2dc9ea7c8a416d239f9fbb5d29fae2739fed0f348c0c6710b5c185d17d373681"
-    },
-    {
       "id": "SP-ESPORIA",
       "kind": "spell",
       "path": ".agents/nyamagia/spells/esporia.md",
       "sha256": "4e264eaf7815a4b7dbb1524940926251e88fffb2c2eed13fa6afe9f66966e119"
-    },
-    {
-      "id": "SP-ESTRATIGRAFIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/estratigrafia.md",
-      "sha256": "3940ca0a4b0298d97e25a25aae64f6cfe92e05a9caa6914ea96b59287db681d7"
     },
     {
       "id": "SP-FERRALIA",
@@ -851,40 +293,10 @@
       "sha256": "9926de74bb70fa7cf9de1ff501f5d2a6d663e5660fab8883b076ca2da10f22bb"
     },
     {
-      "id": "SP-FIRMALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/firmalia.md",
-      "sha256": "0a4e43371d973bc25a56f27edf035962b6b58b63581344a6764260468c54f110"
-    },
-    {
       "id": "SP-GERMINIA",
       "kind": "spell",
       "path": ".agents/nyamagia/spells/germinia.md",
       "sha256": "10384155e0e6c3b02be061f38f9ed47dd1df7c3979354eb76c64e7d94dbe9221"
-    },
-    {
-      "id": "SP-GLOSARIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/glosaria.md",
-      "sha256": "ac3889f33ea6e094a1674d42a1f5a055a5f2187d8b1660bba3cdc160edfbdc80"
-    },
-    {
-      "id": "SP-GREGARIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/gregaria.md",
-      "sha256": "25b2303386f948b4fba517ce85dde048e1fd60985dcf53186d029014ac08a315"
-    },
-    {
-      "id": "SP-MATRICIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/matricia.md",
-      "sha256": "6686ee3b0cbd19a6253ea8e4501714f155ca04f415055d2ecd785a14e5fe8246"
-    },
-    {
-      "id": "SP-METABOLIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/metabolia.md",
-      "sha256": "397cf86c547aa477648997292789fcd71fa90a175d06406a2b78b8f549e76a0b"
     },
     {
       "id": "SP-MNEMOSIA",
@@ -893,46 +305,10 @@
       "sha256": "8c0c781fd96dc06e9941f7aaaf5a9eee55df3f40d6693e33e7fe1a09a0a0ccce"
     },
     {
-      "id": "SP-MORALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/moralia.md",
-      "sha256": "12268d99d48ea32c6db16e027626dcc5f8e5bb564db6b60e2ee3d5c875b0fcd0"
-    },
-    {
-      "id": "SP-NEXALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/nexalia.md",
-      "sha256": "06eb24b3ee392951a8add911464e1741f7e583ad045372fb68f28748aa975ff5"
-    },
-    {
-      "id": "SP-NIHILARIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/nihilaria.md",
-      "sha256": "de736af430f07d676f0b02c666ce3a95dfec92d45a88e767a2ce6f87c0fd3830"
-    },
-    {
-      "id": "SP-NOMINALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/nominalia.md",
-      "sha256": "d13a0bcdb61a0e6bc8190995364519a8541beb1f7d58012815688b979127af11"
-    },
-    {
       "id": "SP-OSMOSIA",
       "kind": "spell",
       "path": ".agents/nyamagia/spells/osmosia.md",
       "sha256": "416dbb6bcfe352bb24bd9f83e127c6372206ab01b8f14564348fe7616fc2173f"
-    },
-    {
-      "id": "SP-PORTALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/portalia.md",
-      "sha256": "2f93d7b392206eac838936faa03a5a0b032986e0f79028c0128b79f4fc00d070"
-    },
-    {
-      "id": "SP-PROBALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/probalia.md",
-      "sha256": "e6fd6f6b435cc3932170c658c879cf8bb064135c21dc1589058101750e549f1c"
     },
     {
       "id": "SP-REVELIA",
@@ -965,28 +341,10 @@
       "sha256": "f791329a9d9b41bfdc59c64599158a4a5ff66d5aa8d159e42162c38ebea82dcf"
     },
     {
-      "id": "SP-VESTIGIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/vestigia.md",
-      "sha256": "6f1d8003c3dde571f1fb1a2d676fff561f843910dfebe76fa3056af287107d6f"
-    },
-    {
-      "id": "SP-VIGILARIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/vigilaria.md",
-      "sha256": "11693f9b33f5523748dfc04991645e0460e8af3c9e38015ac6920729b485c7aa"
-    },
-    {
       "id": "SP-VINCULARIA",
       "kind": "spell",
       "path": ".agents/nyamagia/spells/vincularia.md",
       "sha256": "de383b481b703876c99d59905929c287cc0016b3bab216d91b36ef594078b5ae"
-    },
-    {
-      "id": "SP-VIRIDALIA",
-      "kind": "spell",
-      "path": ".agents/nyamagia/spells/viridalia.md",
-      "sha256": "f096adcc3c2cb3c65afbd361406fe86c3037c9c52c16d06dab3a6b75231e4f57"
     },
     {
       "id": "TE-ALIVE-VS-FOSSILIZED",
@@ -1115,12 +473,6 @@
       "sha256": "c3b7d4cfbd98d4b085fa4c49a5c5ff5442696e26776f255af9d25733bd2e45e3"
     },
     {
-      "id": "TE-EXPORT-DOUBLE-READ",
-      "kind": "tesela",
-      "path": ".agents/nyamagia/teselas/export-double-read.md",
-      "sha256": "071fbf6bb0611b9bed2a2307d243b926a38c559f0c14a90fba3467a03d939973"
-    },
-    {
       "id": "TE-FALSE-DILEMMA",
       "kind": "tesela",
       "path": ".agents/nyamagia/teselas/false-dilemma.md",
@@ -1143,12 +495,6 @@
       "kind": "tesela",
       "path": ".agents/nyamagia/teselas/graph-growth-limit.md",
       "sha256": "e8bee10757b3ee1d70309d8281444e793022dae462f9ac602293bcb2cab9844a"
-    },
-    {
-      "id": "TE-HISTORY-LIVE-HANDOFF",
-      "kind": "tesela",
-      "path": ".agents/nyamagia/teselas/history-live-handoff.md",
-      "sha256": "5e823816c7c2ab7da2e061171aaad7506704003c13952ba8c4195de550ab3937"
     },
     {
       "id": "TE-IDENTITY-AS-PATTERN",
@@ -1263,12 +609,6 @@
       "kind": "tesela",
       "path": ".agents/nyamagia/teselas/real-request-first.md",
       "sha256": "737a86594a796f5da048ea6974aa59a4e2933e0b15f5fa849ee8daee3efe7937"
-    },
-    {
-      "id": "TE-RECOVERABLE-LONG-RUNNING-WORK",
-      "kind": "tesela",
-      "path": ".agents/nyamagia/teselas/recoverable-long-running-work.md",
-      "sha256": "7ec1d4bbf70c83e614ec98e2898d84bf430751edfa82f9300c3e0f35aef76c23"
     },
     {
       "id": "TE-RECURRING-PATCH",
@@ -1517,18 +857,6 @@
       "sha256": "00cfc00d549e49b2df0cfd376f92a2b6408a40efa6092098fc6d6968a5576592"
     },
     {
-      "id": "WF-POSTURA-AL-CIERRE",
-      "kind": "workflow",
-      "path": ".agents/nyamagia/workflows/postura-al-cierre.md",
-      "sha256": "67ff1355741a6c44ea15435ad6bcd14e39b440b868b40cfc074ba9508aacd344"
-    },
-    {
-      "id": "WF-PROSPECCION",
-      "kind": "workflow",
-      "path": ".agents/nyamagia/workflows/prospeccion.md",
-      "sha256": "1a1f4004d48a84aed4c13948c78fa346cd57e867ed0dd16961af93e685e334a5"
-    },
-    {
       "id": "WF-RECONCILIATION",
       "kind": "workflow",
       "path": ".agents/nyamagia/workflows/reconciliation.md",
@@ -1569,5 +897,5 @@
       "origin": "identity-seed:.agents/nyamagia/cartridge/seed/preferences.template.json"
     }
   ],
-  "provenance": "Packaged by cartridge.py esporia --profile seed from this instance's curated seed.json. What travels is a reviewed judgment, not a mechanical property; verify the ledger before distributing."
+  "provenance": "Packaged by cartridge.py esporia --profile agnostic from this instance's curated agnostic.json. What travels is a reviewed judgment, not a mechanical property; verify the ledger before distributing."
 }
