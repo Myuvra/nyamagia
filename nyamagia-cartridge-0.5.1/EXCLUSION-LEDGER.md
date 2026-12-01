@@ -1,6 +1,6 @@
 # Cartridge exclusion ledger
 
-Cartridge **nyamagia 0.5.0** · 131 nodes (4 identity-seed templates + the agnostic method deck).
+Cartridge **nyamagia 0.5.1** · 144 nodes (4 identity-seed templates + the agnostic method deck).
 
 Nairalia's identity travels as a canonical OFFERED SEED (base templates, not lived history): `MEM-IDENTITY`, `MEM-DNA`, `MEM-JOURNAL`, `NY-PREFERENCES`. The deck is hers; the receiving repo adopts, renames or sets it aside.
 
@@ -78,7 +78,6 @@ What did **not** travel (domain or local to this instance):
 - `NY-PREFERENCES`
 - `RE-CHARACTER-INSTANCE-PORTABLE`
 - `RE-SITUATED-CONTINUITY`
-- `RK-CONTRACT`
 - `RK-ROLE-ARCHIVIST`
 - `RK-ROLE-GUIDE`
 - `RK-ROLE-IMPLEMENTER`
@@ -89,10 +88,6 @@ What did **not** travel (domain or local to this instance):
 - `RK-SK-ROADMAP-EXECUTE`
 - `RK-SK-ROADMAP-TRIAGE`
 - `RK-SK-ROADMAP-VERIFY`
-- `RK-WF-CLOSEOUT`
-- `RK-WF-DELIVERY`
-- `RK-WF-RESEARCH`
-- `RK-WF-TRIAGE`
 - `SK-CONSECRALIA`
 - `SK-ESTRATIGRAFIA`
 - `SK-FIRMALIA`

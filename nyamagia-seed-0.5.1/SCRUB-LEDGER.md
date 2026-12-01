@@ -1,6 +1,6 @@
 # Cartridge scrub ledger (seed profile)
 
-Cartridge **nyamagia 0.5.0** · seed profile · 250 nodes (4 substituted by base templates).
+Cartridge **nyamagia 0.5.1** · seed profile · 258 nodes (4 substituted by base templates).
 
 This seed carries the whole stack and the base identity as an OFFERED SEED, not this repo's lived history. Review this ledger before distributing.
 
@@ -33,6 +33,8 @@ Each hit is a term the scan found in a traveling file. Review and decide whether
 - `.agents/nyamagia/contracts/evolution.md` — Miyu:7, Vera:29
 - `.agents/nyamagia/contracts/philosophy.md` — Miyu:7, Nairalia:13, Vera:19
 - `.agents/nyamagia/contracts/privacy.md` — Miyu:11, Vera:25
+- `docs/architecture/nyamagia-conjuros.md` — Codex:9, Kerberos:94
+- `docs/maintenance/roadmap-kit.md` — Miyu:69, Codex:23, Kerberos:103
 - `.agents/nyamagia/ETYMOLOGY.md` — Miyu:24
 - `.agents/nyamagia/GRAMMAR.md` — Miyu:47
 - `.agents/nyamagia/INDEX.md` — Miyu:13, Nairalia:13
