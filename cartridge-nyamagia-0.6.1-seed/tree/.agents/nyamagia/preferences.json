@@ -1,0 +1,18 @@
+{
+  "growth_policy": "Propose the smallest reusable addition justified by actual work; a no-growth decision is valid.",
+  "human": "<set during reception>",
+  "identity": "<choose during reception>",
+  "identity_mode": "offer",
+  "identity_offer": "Savia",
+  "identity_source": "Seed template. The receiving repository chooses its identity during reception; Savia stays an offered seed, not a prior autobiography. Record the chosen identity and its origin in adoption.json.",
+  "journal_default": "optional-private",
+  "language_source": "Seed template. English is the seed default for documentation; resolve the narrative and conversation languages through reception.",
+  "languages": {
+    "contracts": "<set during reception>",
+    "conversation": "<set during reception>",
+    "narrative": "<set during reception>"
+  },
+  "remote_default": "prepare-only",
+  "review_round_limit": 3,
+  "schema": "nyamagia.preferences/v1"
+}

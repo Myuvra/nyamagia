@@ -1,0 +1,20 @@
+{
+  "schema": "nyamagia.proposal-spec/v2",
+  "title": "",
+  "reason": "",
+  "impact": "",
+  "evidence": [],
+  "template_review": {
+    "paths": [],
+    "assessment": ""
+  },
+  "changes": [
+    {
+      "path": ".agents/nyamagia/realemas/REPLACE.md",
+      "action": "write",
+      "source": ".agents/nyamagia/drafts/REPLACE.md",
+      "summary": ""
+    }
+  ],
+  "agent_assessment": null
+}
