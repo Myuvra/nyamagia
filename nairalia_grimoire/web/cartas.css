@@ -1,0 +1,171 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  --papel: #f4eedf;
+  --hoja: #fffaed;
+  --tinta: #27232d;
+  --malva: #514457;
+  --linea: #b7a78e;
+  --serif: Baskervville, Baskerville, "Baskerville Old Face", Georgia, serif;
+  --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+html { scroll-padding-top: 1rem; }
+body { margin: 0; font: 1rem/1.55 var(--sans); color: var(--tinta); background: var(--papel); }
+a, button { color: inherit; text-underline-offset: .22em; }
+button { font: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #91471c; outline-offset: 4px; }
+.saltar { position: absolute; z-index: 2; left: 1rem; top: -6rem; background: white; color: black; padding: .65rem 1rem; }
+.saltar:focus { top: .6rem; }
+.envoltura { margin-inline: auto; width: min(84rem, calc(100% - clamp(2rem, 8vw, 9rem))); }
+.portada {
+  overflow: hidden; color: #fcf2dd; border-bottom: 4px double #c5a86f;
+  background: radial-gradient(ellipse at 80% 60%, #4b414c, transparent 56%), #292a36;
+}
+.portada .envoltura { position: relative; padding-block: clamp(2.2rem, 4.5vw, 4.2rem); }
+.portada .envoltura::after {
+  position: absolute; content: ""; top: 0; right: 0; bottom: 0; width: 29%; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 270 160' fill='none' stroke='%23dcbf86' stroke-linejoin='round'%3E%3Cg opacity='.55' stroke-width='.8'%3E%3Cellipse cx='138' cy='80' rx='111' ry='45' transform='rotate(-14 138 80)'/%3E%3Ccircle cx='138' cy='80' r='69' stroke-dasharray='1 4'/%3E%3Cpath d='M14 110 248 50m-4-7 4 7-7 4M40 32l4 2 2 5 2-5 5-2-5-2-2-5-2 5ZM221 117l3 2 1 4 2-4 4-2-4-1-2-5-1 5ZM24 95h7m-3-4v8m180-86h7m-3-4v8'/%3E%3C/g%3E%3Cg fill='%233b3845'%3E%3Crect x='91' y='31' width='72' height='109' rx='5' transform='rotate(-18 113 109)'/%3E%3Crect x='99' y='26' width='72' height='109' rx='5' transform='rotate(-5 123 108)'/%3E%3Crect x='106' y='22' width='72' height='109' rx='5' transform='rotate(10 136 106)'/%3E%3C/g%3E%3Cg transform='rotate(10 136 106)'%3E%3Crect x='110' y='26' width='64' height='101' rx='3' stroke-width='.7'/%3E%3Ccircle cx='142' cy='76' r='22'/%3E%3Ccircle cx='142' cy='76' r='18' stroke-dasharray='1 3'/%3E%3Cpath d='m142 47 5 21 15 8-15 6-5 22-5-22-15-6 15-8Zm0 16 3 10 7 3-7 3-3 10-3-10-7-3 7-3Z'/%3E%3Cpath d='M137 35h10m-10 83h10'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+}
+.portada h1 { margin: 0; font: 400 clamp(2.8rem, 6vw, 5.7rem)/.99 var(--serif); letter-spacing: -.047em; max-width: 70%; text-wrap: balance; }
+.portada p { max-width: min(67%, 42rem); margin: 1rem 0 0; color: #e5d6c6; font-size: clamp(.98rem, 1.35vw, 1.12rem); }
+.portada a:focus-visible { outline-color: #ffe0a5; }
+main { padding-bottom: 3.75rem; }
+.controles { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1rem; border-bottom: 1px solid var(--linea); padding-block: .9rem; }
+.controles a, .controles button { display: inline-flex; min-height: 2.55rem; align-items: center; font-size: .96rem; }
+.controles a { color: #493e51; text-decoration-thickness: 1px; }
+.controles button { border: 1px solid #ac9983; border-radius: 4px; padding: .35rem .85rem; background: transparent; }
+.controles button:hover { background: #e7ddca; }
+.controles #sacar { color: #fffaeb; background: #473d4e; border-color: #473d4e; }
+.controles #sacar:hover { background: #5c4c65; }
+.familia { margin-top: 2.3rem; }
+.familia > h2 { margin: 0 0 .9rem; font: 400 clamp(2rem, 3.6vw, 3.35rem)/1.06 var(--serif); letter-spacing: -.04em; }
+.pliego { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(.9rem, 1.45vw, 1.45rem); }
+.carta {
+  min-width: 0; display: flex; flex-direction: column; background: var(--hoja);
+  --esmalte: #514153; --bajo: #342d3c;
+  border: 1px solid #a3927a; border-radius: .65rem; padding: 4px;
+  box-shadow: 0 2px 0 #d5c9b1, 0 5px 14px -10px #4d4042;
+}
+.carta:target { outline: 3px solid #94612c; outline-offset: 3px; }
+.carta:nth-child(3n+2) { --esmalte: #465561; --bajo: #303941; }
+.carta:nth-child(3n+3) { --esmalte: #665449; --bajo: #463934; }
+#conceptos .carta { --esmalte: #475a50; --bajo: #2f3d37; }
+#conceptos .carta:nth-child(even) { --esmalte: #53605c; --bajo: #343e3d; }
+#mosaico .carta { --esmalte: #754c39; --bajo: #42303a; }
+#mosaico .carta:nth-child(even) { --esmalte: #4c6166; --bajo: #303f48; }
+.estampa {
+  position: relative; display: grid; place-items: center; border-radius: .42rem .42rem 0 0;
+  min-height: 7rem; overflow: hidden; isolation: isolate; border-bottom: 2px solid #be9e69;
+  background: radial-gradient(ellipse at center, var(--esmalte) 16%, var(--bajo) 90%);
+}
+.estampa::before {
+  content: ""; position: absolute; inset: 5px; border: 1px solid #b9a57d; opacity: .8;
+  border-radius: .25rem .25rem 0 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 235 96' fill='none' stroke='%23dcc597' stroke-width='.8'%3E%3Ccircle cx='117.5' cy='48' r='36'/%3E%3Ccircle cx='117.5' cy='48' r='40' stroke-dasharray='1 3'/%3E%3Cpath d='M10 48h43m11 0h10m87 0h10m11 0h43M19 45v6m199-6v6M53 48l5-3 5 3-5 3Zm118 0 5-3 5 3-5 3Z'/%3E%3Cpath d='m16 22 2-2 2 2-2 2Zm197 53 2-2 2 2-2 2Zm2-50 2-2 2 2-2 2ZM20 72l2-2 2 2-2 2Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.estampa::after {
+  content: ""; width: 3.4rem; height: 3.4rem; background: #f1dbad;
+  mask: var(--sello, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='m24 4 4 14 12 6-12 5-4 15-5-15-12-5 12-6Z'/%3E%3C/svg%3E")) center / contain no-repeat;
+}
+/* Las planchas de las cartas son dibujos locales. La máscara hereda el oro de impresión. */
+[data-simbolo="revelia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M4 24Q13 11 24 11T44 24Q36 37 24 37T4 24ZM31 24a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM24 4v4m-12 0 2 4m22-4-2 4'/%3E%3C/svg%3E"); }
+[data-simbolo="tramestra"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M7 7v34m34-34v34M4 11h40M4 37h40M12 13v22m6-22v22m6-22v22m6-22v22m6-22v22M8 29l24-14 7 1-4 6-24 13Zm9-4 9-5'/%3E%3C/svg%3E"); }
+[data-simbolo="specularia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M31 30c-5 4-13 2-17-5s-3-15 2-18 13-2 18 5 3 15-3 18ZM28 27c-4 2-9 0-12-5S14 11 18 9s9 0 12 5 2 11-2 13Zm6 1 7 11-3 3-8-11M18 19l6-5m-5 9 9-7'/%3E%3C/svg%3E"); }
+[data-simbolo="ferralia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M4 24h39l-2 4-9 2-3 5 5 4v2H15v-2l5-4-3-6-7-1ZM14 12l10-7 6 7-10 7Zm11 4 10 11M6 16l3 1m20-13 2-2m5 13 4-1'/%3E%3C/svg%3E"); }
+[data-simbolo="concordia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M6 29c3-12 9-15 17-11l7 5-4 4-6-4-8 9ZM42 19c-3 12-9 15-17 11l-6-4m11-3 7-7M6 26l7 7-4 5-8-8Zm29-11 4-5 8 8-4 4ZM20 31l3 4m2-5 3 4M16 8h4m-2-2v4'/%3E%3C/svg%3E"); }
+[data-simbolo="mnemosia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M5 12q10-5 19 2 8-7 19-2v25q-11-4-19 2-9-6-19-2Zm19 2v25M10 18q5-2 9 1m-9 5q5-2 9 1m10-7q4-2 9-1m-9 7q4-2 9-1M32 10l1-4 5 3'/%3E%3C/svg%3E"); }
+[data-simbolo="hilito"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M28 9q9 4 8 14t-11 12q-11 0-13-10T18 10q6-3 10-1ZM18 12q10 6 14 15m-18-9q7 3 15 15m-16-8q7 2 11 10m3-25q-2 3-3 6m8-3-4 7M23 35q-1 7-9 6-9-2-10 3'/%3E%3C/svg%3E"); }
+[data-simbolo="sigilia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M18 23q3-5 1-9-2-4 1-7 4-4 8 0 3 3 1 7-2 4 1 9l5 4v4H13v-4ZM8 35q8-3 16 0t16 0l-4 5-8-1-5 3-7-3-8 1Z'/%3E%3C/svg%3E"); }
+[data-simbolo="germinia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M23 40q3-17 0-22m3 11 9-11M23 22Q9 21 7 8q14 0 16 14Zm5 5q0-14 16-17 0 13-16 17ZM15 39q9-4 17 0m-23 4h30M13 13l6 6m13 3 7-7'/%3E%3C/svg%3E"); }
+[data-simbolo="vincularia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M8 30q-6-6 0-12l7-7q6-6 12 0 5 5 1 10m-7-3 2-2q1-2 0-3-2-1-4 1l-8 8q-2 3 1 5m26-11q6 6 0 12l-7 7q-6 6-12 0-5-5-1-10m7 3-2 2q-1 2 0 3 2 1 4-1l8-8q2-3-1-5M16 29l15-15'/%3E%3C/svg%3E"); }
+[data-simbolo="estratigrafia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M4 19l19-12 21 12-19 12ZM4 26l21 12 19-13M4 33l21 11 19-13M15 19l10-6 7 4m-9 4 4-2'/%3E%3C/svg%3E"); }
+[data-simbolo="conjuro"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M7 38 30 15l3 3L10 41Zm20-19 3 3M34 4l2 6 7 2-7 3-2 6-2-7-6-2 6-2ZM13 9l2 4 4 1-4 2-2 4-1-4-5-2 5-1Z'/%3E%3C/svg%3E"); }
+[data-simbolo="realema"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M5 13l17-6 21 5-3 24-16 6-20-6ZM22 7l2 35M9 17l9-3m11 0 10 2M11 32l5-10 3 9m8 4 6-7 3 3'/%3E%3C/svg%3E"); }
+[data-simbolo="parecencia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M5 24q6-9 15-9t15 9q-7 8-15 8T5 24ZM25 24a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM26 10q10-1 17 8m-14-4q8 0 12 6m-12 15q7 0 13-7'/%3E%3C/svg%3E"); }
+[data-simbolo="tesela"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M6 8h15v15H6Zm20 0h15v15H26ZM6 28h15v14H6Zm27-3 10 8-9 11-10-9ZM11 13h5v5m15-5h5v5M11 33h5v5'/%3E%3C/svg%3E"); }
+[data-simbolo="formula"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M4 17h10v14H4Zm31 0h9v14h-9ZM16 24h5m-2-2v5m5-3h8m-4-4 4 4-4 4m-8-14 2-2 2 2m-2-2v8'/%3E%3C/svg%3E"); }
+[data-simbolo="rol"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M6 12q10 1 19-4l-1 15q-1 8-8 12-8-4-10-14Zm23 1 13 2-2 13q-2 8-9 12-5-2-8-6m-13-16 4 1m3-1 4-2m-8 9q3 2 6-1m9 1 3 2m2 0 4-2m-9 8q3-2 6 0'/%3E%3C/svg%3E"); }
+[data-simbolo="workflow"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M5 8h12v9H5Zm26 14h12v9H31ZM6 34h12v8H6Zm12-22h13q6 0 6 7m-3-3 3 3 3-3m-5 18q-2 6-14 5m3-3-3 3 3 3'/%3E%3C/svg%3E"); }
+[data-simbolo="constelacion"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M10 14l12 5 11-8m-11 8L11 34l20 3 8-12m-17-6 17 6m-6-14 6 14M12 13a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm13 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm11-9a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM14 34a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm20 3a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm8-12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z'/%3E%3C/svg%3E"); }
+[data-simbolo="modificador"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' d='M5 13h10m8 0h20M5 25h22m8 0h8M5 37h12m8 0h18M23 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0Zm12 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM25 37a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z'/%3E%3C/svg%3E"); }
+[data-simbolo="segunda-fruta-prohibida"] {
+  --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M23 16C14 7 3 16 5 28c1 8 7 16 13 15l5-2V16Zm4 0c8-6 18-1 16 11-1 10-7 17-12 16l-4-2V16ZM24 14c0-5-1-8-4-11m5 9c1-6 5-9 12-9-1 6-5 10-12 9Z'/%3E%3Cpath d='M20 30c-5 2-8-2-7-7 4 1 6 3 7 7Zm10 0c5 2 8-2 7-7-4 1-6 3-7 7Z' fill='black' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+}
+.lectura { padding: .85rem .8rem .45rem; overflow-wrap: anywhere; }
+.pregunta { border-inline-start: 2px solid #ab8958; padding-inline-start: .65rem; font-weight: 600; }
+.folio { font-variant-numeric: tabular-nums; color: var(--malva); margin-inline-end: .5em; }
+[data-simbolo="retomar-trabajo"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M12 14a15 15 0 1 1-4 15M12 5v10H3m18 2 12 7-12 7Z'/%3E%3C/svg%3E"); }
+[data-simbolo="historial-en-vivo"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M4 10h11c6 0 6 13 11 13h6M4 36h11c6 0 6-13 11-13m3-5 6 5-6 5m10-5a3 3 0 1 1 6 0 3 3 0 1 1-6 0Z'/%3E%3C/svg%3E"); }
+[data-simbolo="doble-lectura"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M5 7h25v27H5Zm8 32h24V15m-25 6 4 4 8-9m6 24 4 3 9-10'/%3E%3C/svg%3E"); }
+[data-simbolo="mensaje-humano"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M5 8h31v20H18L9 36v-8H5Zm7 6h17m-17 6h11m4 15h14m-5-5 5 5-5 5'/%3E%3C/svg%3E"); }
+[data-simbolo="elegir-instancia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M24 41V27c0-9-13-6-13-15m13 15c0-9 13-6 13-15M5 12l6-7 6 7m14 0 6-7 6 7'/%3E%3C/svg%3E"); }
+[data-simbolo="fuente-de-la-ficha"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M6 6h25v10M6 6v32h12m-6-24h10m-10 6h7m5 6a8 8 0 1 1 16 0 8 8 0 1 1-16 0Zm14 6 7 9'/%3E%3C/svg%3E"); }
+[data-simbolo="perspectiva-del-turno"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M3 17q10-13 21 0-11 13-21 0Zm22 15q10-13 20 0-10 13-20 0ZM16 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm22 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z'/%3E%3C/svg%3E"); }
+[data-simbolo="compartir-historia"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M7 39h34M12 39V7h22v32M12 7l15 5v27m-5-16h1m12-2h9m-3-3 3 3-3 3'/%3E%3C/svg%3E"); }
+[data-simbolo="escuchar-en-pausa"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M9 22c-4-17 22-20 22-4 0 8-9 10-10 16-1 8-12 7-12 0m6-14c-1-10 12-10 11-2-1 4-6 5-7 9m17-4v14m6-14v14'/%3E%3C/svg%3E"); }
+[data-simbolo="confirmar-el-plan"] { --sello: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M7 6h27l6 7v27H7Zm25 0v9h8M13 16h10m-10 7h12m-11 8 4 4 10-10'/%3E%3C/svg%3E"); }
+.tipo { margin: 0 0 .3rem; font: 700 .69rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .13em; color: #614857; }
+.lectura h3 { margin: 0 0 .6rem; font: 400 clamp(1.65rem, 2.4vw, 2.6rem)/1.03 var(--serif); color: #332a36; letter-spacing: -.045em; }
+.lectura .efecto { margin: .45rem 0 .85rem; font: 400 1.16rem/1.3 var(--serif); }
+.ejemplo, .detalle { margin: .65rem 0; font-size: .91rem; line-height: 1.46; color: #423c3d; }
+.lectura strong { display: block; font-size: .88em; font-weight: 650; color: #5d4555; }
+.lectura code { font: .88em/1.25 "Courier Prime", Consolas, monospace; overflow-wrap: anywhere; }
+.fuentes { border-top: 1px solid #d8cbb4; margin: auto .8rem 0; padding: .5rem 0 .58rem; color: #544257; font-size: .81rem; }
+.fuentes a { display: inline-block; }
+.fuentes a + a { margin-left: .6em; }
+.referencia-impresa { display: none; }
+.glosa { display: none; }
+.glosa:target {
+  display: block; margin: 2rem auto 0; max-width: 58rem; padding: clamp(1rem, 3vw, 2.1rem);
+  border: 1px solid var(--linea); border-top: 3px solid #7a656c; background: var(--hoja);
+}
+.glosa h2 { margin: 0 0 .45rem; font: 400 clamp(1.8rem, 3vw, 2.75rem)/1.1 var(--serif); }
+.glosa .ruta { font-size: .85rem; overflow-wrap: anywhere; color: #604b60; }
+.glosa pre { padding-block: .8rem; white-space: pre-wrap; overflow-wrap: anywhere; font: .95rem/1.6 var(--sans); }
+.glosa .muestra { margin: .4rem 0 1.4rem; padding: .85rem; border-left: 3px solid #8f6346; background: #f1e8d8; }
+.glosa .markdown { line-height: 1.65; overflow-wrap: anywhere; }
+.glosa .markdown :is(h1, h2, h3, h4) { margin: 1.45em 0 .45em; font-family: var(--serif); line-height: 1.2; }
+.glosa .markdown h1 { font-size: 1.8rem; }
+.glosa .markdown h2 { font-size: 1.55rem; }
+.glosa .markdown :is(ul, ol) { padding-inline-start: 1.6em; }
+.glosa .markdown li + li { margin-block-start: .35rem; }
+.glosa .markdown blockquote { margin-inline: 0; padding-inline: 1em; border-left: 3px solid var(--linea); }
+.glosa .markdown code { padding: .1em .25em; border-radius: .2em; background: #f1e8d8; font-size: .9em; }
+.glosa .markdown pre { padding: .85rem; background: #f1e8d8; }
+.glosa .markdown pre code { padding: 0; }
+.glosa .markdown table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.glosa .markdown :is(th, td) { padding: .45rem .65rem; border: 1px solid var(--linea); text-align: left; vertical-align: top; }
+.glosa .markdown th { background: #eee3ce; }
+.glosa nav { display: flex; gap: .65rem 1.2rem; flex-wrap: wrap; border-top: 1px solid var(--linea); padding-top: .8rem; }
+@media (max-width: 70rem) { .pliego { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 54rem) { .pliego { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 38rem) {
+  .portada .envoltura::after { width: 22%; right: 0; background-size: 134%; }
+  .portada h1 { max-width: 77%; font-size: clamp(2.5rem, 10vw, 3.5rem); }
+  .portada p { max-width: 75%; font-size: 1rem; }
+  .controles { gap: .35rem .8rem; }
+}
+@media (max-width: 32rem) { .pliego { grid-template-columns: 1fr; } }
+@page { size: A4 portrait; margin: 9mm; }
+@media print {
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  html, body { margin: 0; background: white; }
+  .portada, .saltar, .controles, .familia > :not(.pliego), .glosa:target, body > footer { display: none; }
+  main.envoltura { display: grid; grid-template-columns: repeat(2, 91mm); grid-auto-rows: minmax(132mm,auto); align-content: start; justify-content: center; width: 100%; gap: 4mm; padding: 0; }
+  .familia, .pliego { display: contents; }
+  .carta { break-inside: avoid; padding: .8mm; min-height: 132mm; box-shadow: none; border-radius: 2mm; }
+  .carta:target { outline: 0; }
+  .estampa { min-height: 23mm; }
+  .estampa::before { inset: 1mm; }
+  .estampa::after { width: 12mm; height: 12mm; }
+  .lectura { padding: 2.4mm 3.6mm 1.2mm; }
+  .tipo { font-size: 7.2pt; }
+  .pregunta { margin: 1mm 0; font-size: 9pt; }
+  .lectura h3 { margin: .8mm 0 1.4mm; font-size: 18.5pt; }
+  .lectura .efecto { margin: 1mm 0 2mm; font-size: 12pt; line-height: 1.23; }
+  .ejemplo, .detalle { margin: 1.7mm 0; font-size: 9.4pt; line-height: 1.3; }
+  .fuentes { margin-inline: 3.6mm; padding: 1mm 0; font-size: 8pt; }
+  #mosaico .fuentes a { display: none; }
+  .referencia-impresa { display: block; font-size: 8pt; overflow-wrap: anywhere; }
+}

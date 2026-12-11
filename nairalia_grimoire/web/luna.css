@@ -1,0 +1,145 @@
+/* Edición Miyu. El pliego A4 usa tintas independientes de la pantalla. */
+:root {
+  --noche: #100b16;
+  --panel-lunar: #211727;
+  --borde-lunar: #50394e;
+  --letra-lunar: #fff0fa;
+  --suave: #c9b5c9;
+  --rosa: #ffa8d8;
+  --laser: #ff73bf;
+  --lila: #c6beff;
+  --mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+  /* Broche del lazo, compartido por las cartas que aún no tienen sello propio. */
+  --broche: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M15 19 3 11l1 22 11-5m18-9 12-8-1 22-11-5M14 30l-5 12 9-5 1 5 4-9m11-3 5 12-9-5-1 5-4-9M14 18l1-10 8 6h4l7-6 1 12q3 13-11 14T14 18Zm4 6h2m8 0h2m-8 4 2 1 2-1'/%3E%3C/svg%3E");
+}
+.firma, .tirada, .indice-familias, .acciones-cubierta { font-family: var(--mono); }
+.acciones-cubierta { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.15rem; }
+.acciones-cubierta > * { font-size: .94rem; font-weight: 650; }
+.acciones-cubierta button {
+  padding: .7rem 1.12rem; border: 1px solid var(--rosa); border-radius: .45rem;
+  background: var(--rosa); color: #260e22;
+}
+.acciones-cubierta button:hover { background: #ffd1ec; }
+.acciones-cubierta a { color: var(--lila); text-underline-offset: .29em; }
+.retrato img { display: block; width: 100%; height: auto; }
+.indice-familias { color: var(--letra-lunar); }
+.indice-familias summary { cursor: pointer; padding: .45rem .25rem; font-weight: 650; }
+.indice-familias summary span { color: var(--rosa); }
+.indice-familias div { display: flex; flex-wrap: wrap; gap: 0 1.1rem; padding: .5rem 0; }
+
+@media screen {
+  :root {
+    color-scheme: dark;
+    --papel: var(--noche); --hoja: var(--panel-lunar); --tinta: var(--letra-lunar);
+    --linea: var(--borde-lunar); --malva: var(--suave);
+    --serif: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    --sans: "Segoe UI", system-ui, sans-serif;
+  }
+  :focus-visible { outline-color: var(--lila); }
+  .saltar { color: var(--noche); background: var(--lila); }
+  .vistas { background: var(--noche); }
+  .vistas a[aria-current="page"] { color: var(--rosa); border-color: var(--laser); }
+  .portada {
+    color: var(--letra-lunar); border: 0; border-bottom: 1px solid var(--borde-lunar);
+    background:
+      radial-gradient(ellipse at 76% 57%, #49233e 0, transparent 48%),
+      linear-gradient(105deg, #120d19 38%, #201224 80%, #160f1d);
+  }
+  .portada .cubierta {
+    min-height: 23rem; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    align-items: center; gap: clamp(1rem, 5vw, 5rem); padding-block: clamp(2rem, 3.6vw, 3.25rem);
+  }
+  .portada .cubierta::after { content: none; }
+  .portada .firma {
+    max-width: none; margin: 0 0 1rem; color: var(--lila); font: 700 .9rem/1 var(--mono);
+    letter-spacing: .17em; text-transform: uppercase;
+  }
+  .firma span { color: var(--laser); }
+  .portada h1 { max-width: none; font-size: clamp(3.3rem, 6.1vw, 6rem); line-height: .95; }
+  .portada h1 em { display: block; color: var(--rosa); font-weight: 400; }
+  .portada .instruccion { max-width: 45ch; color: var(--suave); line-height: 1.5; margin: 1.15rem 0 1.35rem; }
+  .portada a:focus-visible { outline-color: var(--lila); }
+  .retrato {
+    width: min(100%, 23rem); justify-self: center; position: relative; isolation: isolate;
+    transform: rotate(2deg); padding: .36rem; border: 1px solid #c481ac; border-radius: .75rem;
+    background: #271629; box-shadow: .6rem .65rem 0 -.15rem #332035, .6rem .65rem 0 -.09rem #875d85, 0 1rem 3rem #08050c95;
+  }
+  .retrato img { border: 1px solid #4f2d4b; border-radius: .43rem; aspect-ratio: 1; }
+  .controles { gap: .45rem 1.3rem; align-items: baseline; font-family: var(--mono); }
+  .controles .indice-familias { flex: 1 1 15rem; }
+  .controles .tirada { color: var(--rosa); font-size: .88rem; }
+  .controles a { color: var(--lila); }
+  .controles button { border-color: #76546e; border-radius: .45rem; color: var(--letra-lunar); }
+  .controles button:hover { background: #332036; }
+  .familia { --palo: #ff98ce; --halo: #4d2442; }
+  .familia:nth-of-type(4n+2) { --palo: #c4b6ff; --halo: #382a53; }
+  .familia:nth-of-type(4n+3) { --palo: #f9b0ce; --halo: #51263c; }
+  .familia:nth-of-type(4n) { --palo: #b1dcef; --halo: #2c384e; }
+  .familia > h2 { display: flex; align-items: center; gap: 1rem; color: var(--letra-lunar); }
+  .familia > h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg,var(--palo),transparent 75%); opacity: .56; }
+  .carta {
+    border: 1px solid #67485f; border-radius: .8rem; padding: .27rem;
+    background: linear-gradient(160deg,#2b1e33,#1a1320 58%);
+    box-shadow: 0 .22rem 0 #251427, 0 .5rem 1.2rem #06040850;
+    transition: transform .18s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .carta:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--palo) 70%, #67485f);
+    box-shadow: 0 .22rem 0 #251427, 0 .85rem 1.9rem #06040875,
+                0 0 0 1px color-mix(in srgb, var(--palo) 35%, transparent),
+                0 0 1.6rem -.3rem color-mix(in srgb, var(--palo) 45%, transparent);
+  }
+  .carta:target { outline-color: var(--laser); }
+  .estampa::after { transition: filter .2s ease; filter: drop-shadow(0 0 .35rem color-mix(in srgb, var(--palo) 45%, transparent)); }
+  .carta:hover .estampa::after { filter: drop-shadow(0 0 .6rem color-mix(in srgb, var(--palo) 70%, transparent)); }
+  .acciones-cubierta button { transition: transform .15s ease, background .15s ease, box-shadow .2s ease; }
+  .acciones-cubierta button:hover { transform: translateY(-1px); box-shadow: 0 .5rem 1.2rem -.4rem var(--laser); }
+  .familia > h2::before {
+    content: ""; width: .5rem; height: .5rem; border-radius: 50%;
+    background: var(--palo); box-shadow: 0 0 .5rem var(--palo); flex: 0 0 auto;
+  }
+  .estampa, .naipe .grabado {
+    color: var(--palo, var(--rosa));
+    background:
+      radial-gradient(circle at 23% 19%, currentColor .9px, transparent 1.5px),
+      radial-gradient(circle at 77% 76%, currentColor 1px, transparent 1.6px),
+      radial-gradient(circle at 16% 77%, #dbb1e2 .8px, transparent 1.5px),
+      radial-gradient(ellipse at center, var(--halo,#4d2442), #150d1d 81%);
+  }
+  .estampa { min-height: 7rem; border-bottom: 1px solid #734d6b; border-radius: .53rem .53rem 0 0; }
+  .familia { --sello: var(--broche); }
+  .estampa::before {
+    inset: .3rem; border-color: #714664; border-radius: .32rem; opacity: 1;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 100' fill='none' stroke='%23c98dbb' stroke-width='.8'%3E%3Ccircle cx='120' cy='50' r='35'/%3E%3Ccircle cx='120' cy='50' r='39' stroke-dasharray='1 4'/%3E%3Cpath d='M3 52h26l7-7h24l7 7h13m80 0h13l7-7h24l7 7h26M12 60h25l5-5h12m132 0h12l5 5h25M26 25h9m-4.5-4.5v9m168 43h9m-4.5-4.5v9'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
+  .estampa::after { background: currentColor; }
+  .tipo, .folio, .fuentes, .lectura strong { font-family: var(--mono); }
+  .tipo { color: var(--palo); font-size: .78rem; letter-spacing: .08em; }
+  .lectura h3 { color: var(--letra-lunar); }
+  .pregunta { color: #f4dfef; border-color: var(--palo); }
+  .lectura .efecto { color: #fff0fa; }
+  .ejemplo, .detalle { color: var(--suave); }
+  .lectura strong { color: var(--palo); }
+  .fuentes { color: var(--lila); border-color: #50384e; }
+  .glosa:target { border-radius: .65rem; border-top-color: var(--laser); }
+  .glosa a { color: var(--lila); }
+  .glosa .ruta { color: var(--rosa); }
+  .glosa .muestra, .glosa .markdown :is(code,pre,th) { background: #302234; }
+  .glosa .muestra { border-color: var(--laser); }
+  @media (max-width: 40rem) {
+    .portada .cubierta { grid-template-columns: 1fr; gap: 1.4rem; padding: 1.65rem 0 2rem; }
+    .portada h1 { font-size: clamp(3rem,11vw,4.4rem); }
+    .portada h1 em { display: inline; }
+    .portada .instruccion { max-width: 100%; }
+    .retrato { width: min(100% - 1rem, 22rem); }
+    .retrato img { aspect-ratio: 1.85; object-fit: cover; object-position: 50% 39%; }
+  }
+}
+@media print {
+  .estampa { background: #faebf5; border-color: #974876; }
+  .estampa::before { background: none; border-color: #b38bac; }
+  .estampa::after { background: #71385c; }
+  .carta { background: white; border-color: #876a86; }
+  .pregunta { border-color: #a44776; }
+}

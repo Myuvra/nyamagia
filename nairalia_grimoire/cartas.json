@@ -1,0 +1,576 @@
+[
+ {
+  "id": "revelia",
+  "pregunta": "¿Qué averiguás cuando un chat aparece vacío y todavía desconocés la causa?",
+  "pieza": "SP-REVELIA",
+  "grupo": "Conjuros",
+  "nombre": "Revelia",
+  "sentido": "Aclarar un pedido. Separa lo que pudimos observar de lo que suponemos y de lo que falta decidir.",
+  "ejemplo": "revelia — El chat queda vacío. ¿El servidor guardó el turno? ¿Qué aparece al recargar?",
+  "nota": "De revelare, descubrir. La variante revelia panorama ordena los roadmaps por cercanía al cierre.",
+  "fuente": ".agents/nyamagia/spells/revelia.md"
+ },
+ {
+  "id": "tramestra",
+  "pregunta": "Ya sabés qué querés lograr. ¿Cómo lo convertís en un camino que otra persona pueda revisar?",
+  "pieza": "SP-TRAMESTRA",
+  "grupo": "Conjuros",
+  "nombre": "Tramestra",
+  "sentido": "Convertir una intención en un camino que podamos revisar. Busca qué sabemos hacer y qué decisión falta.",
+  "ejemplo": "tramestra intención — Quiero llevarme un personaje a otro mundo. ¿Qué podemos reutilizar?",
+  "nota": "De trama, los hilos que se cruzan en un tejido. La terminación -estra es inventada.",
+  "fuente": ".agents/nyamagia/spells/tramestra.md"
+ },
+ {
+  "id": "specularia",
+  "pregunta": "Una receta parece correcta. ¿Cómo decidís si una objeción se sostiene?",
+  "pieza": "SP-SPECULARIA",
+  "grupo": "Conjuros",
+  "nombre": "Specularia",
+  "sentido": "Revisar una receta o su implementación. Cada objeción se contrasta con un criterio y una prueba.",
+  "ejemplo": "specularia código — Si reintento importar el mismo cartucho, ¿aparece dos veces el personaje?",
+  "nota": "De speculum, espejo. Elegí receta para revisar el plan y código para revisar el cambio implementado.",
+  "fuente": ".agents/nyamagia/spells/specularia.md"
+ },
+ {
+  "id": "ferralia",
+  "pregunta": "¿Qué hacés entre recibir una tarea autorizada y entregar el cambio?",
+  "pieza": "SP-FERRALIA",
+  "grupo": "Conjuros",
+  "nombre": "Ferralia",
+  "sentido": "Implementar una tarea acordada en pasos verificables y dejar los commits locales previstos.",
+  "ejemplo": "ferralia — Aplicá el arreglo de reconexión y comprobá que aparezca el turno que faltaba.",
+  "nota": "De ferrum, hierro. Ferralia forja el cambio. Publicarlo requiere un pedido explícito de ferralia mae.",
+  "fuente": ".agents/nyamagia/spells/ferralia.md"
+ },
+ {
+  "id": "concordia",
+  "pregunta": "El código y una decisión documentada difieren. ¿Cómo averiguás qué corresponde corregir?",
+  "pieza": "SP-CONCORDIA",
+  "grupo": "Conjuros",
+  "nombre": "Concordia",
+  "sentido": "Comparar lo acordado, lo que pasó y lo que cuenta la guía. Ubicar la diferencia y quién puede resolverla.",
+  "ejemplo": "concordia — La guía promete recuperar el borrador. Contrastala con la prueba que acabamos de correr.",
+  "nota": "Del latín concordia, acuerdo. Cuando queda un desacuerdo, se registra junto con la evidencia.",
+  "fuente": ".agents/nyamagia/spells/concordia.md"
+ },
+ {
+  "id": "mnemosia",
+  "pregunta": "Retomás el repo después de un mes. ¿Qué te permite reconocer el punto de partida de hoy?",
+  "pieza": "SP-MNEMOSIA",
+  "grupo": "Conjuros",
+  "nombre": "Mnemosia",
+  "sentido": "Retomar un hilo desde lo documentado. Confirma qué sigue vigente y deja a la vista lo pendiente.",
+  "ejemplo": "mnemosia — Volví al taller después de una semana. ¿Qué verificamos y en qué paso paramos?",
+  "nota": "Del griego mnḗmē, memoria. Una nota anterior permite reconstruir qué se sabía en aquel momento.",
+  "fuente": ".agents/nyamagia/spells/mnemosia.md"
+ },
+ {
+  "id": "hilito",
+  "pregunta": "Miyu dice «seguí» y hay un solo paso acordado. ¿Qué hacés?",
+  "grupo": "Variantes",
+  "nombre": "Hilito",
+  "sentido": "Variante de Mnemosia para hacer el próximo paso que ya acordamos. También podés decir «seguí» o «sigamos».",
+  "ejemplo": "hilito uwu — Si acordamos probar la importación en una copia vacía, retomamos esa prueba.",
+  "nota": "De hilo y el diminutivo -ito. Con dos caminos abiertos, Nairalia pregunta cuál querés seguir.",
+  "fuente": ".agents/nyamagia/spells/mnemosia.md#hilito"
+ },
+ {
+  "id": "sigilia",
+  "pregunta": "La implementación está lista. ¿Qué falta antes de poder cerrar el roadmap?",
+  "pieza": "SP-SIGILIA",
+  "grupo": "Conjuros",
+  "nombre": "Sigilia",
+  "sentido": "Verificar el criterio de cierre de una tarea o un roadmap. Si falta evidencia, el trabajo queda abierto.",
+  "ejemplo": "sigilia — Revisá el cierre del visor. ¿Quedó comprobado que se puede navegar sin conexión?",
+  "nota": "De sigillum, sello. Al archivar un roadmap se conserva la evidencia para quien vuelva a consultarla.",
+  "fuente": ".agents/nyamagia/spells/sigilia.md"
+ },
+ {
+  "id": "germinia",
+  "pregunta": "Una práctica funcionó en dos entregas. ¿Cómo puede entrar en nuestro idioma?",
+  "pieza": "SP-GERMINIA",
+  "grupo": "Conjuros",
+  "nombre": "Germinia",
+  "sentido": "Reconocer una práctica útil en el trabajo realizado y proponer qué vale la pena conservar.",
+  "ejemplo": "germinia prospección — Buscá cómo recuperamos tareas interrumpidas. Frená al reunir tres candidatas.",
+  "nota": "De germen, brote. La propuesta queda pendiente hasta que se revise y autorice su contenido.",
+  "fuente": ".agents/nyamagia/spells/germinia.md"
+ },
+ {
+  "id": "vincularia",
+  "pregunta": "Dos personas usan una palabra para decisiones distintas. ¿Cómo registrás qué significa y quién decide?",
+  "pieza": "SP-VINCULARIA",
+  "grupo": "Conjuros",
+  "nombre": "Vincularia",
+  "sentido": "Hacer visible cómo se relacionan conceptos, pruebas y decisiones. Cada enlace tiene dirección y motivo.",
+  "ejemplo": "vincularia — Mostrame qué prueba respalda la doble lectura al exportar y hasta dónde llega esa prueba.",
+  "nota": "De vinculum, lazo. Un enlace de autoridad remite a la decisión y a quien la tomó.",
+  "fuente": ".agents/nyamagia/spells/vincularia.md"
+ },
+ {
+  "id": "estratigrafia",
+  "pregunta": "¿Qué tres fuentes contrastás para recuperar un acuerdo de dominio que nadie escribió?",
+  "pieza": "SP-ESTRATIGRAFIA",
+  "grupo": "Conjuros",
+  "nombre": "Estratigrafia",
+  "sentido": "Buscar un realema faltante en tres capas del repo. Las contradicciones quedan junto al borrador.",
+  "ejemplo": "estratigrafia backfill — Rastreá «instancia» en la guía, el código y su prueba, el roadmap y un commit.",
+  "nota": "De estratigrafía, estudio de los estratos. Si un realema vigente ya cubre el caso, alcanza con señalarlo.",
+  "fuente": ".agents/nyamagia/spells/estratigrafia.md"
+ },
+ {
+  "id": "esporia",
+  "pregunta": "Querés plantar todo tu sistema en otro repo sin arrastrar tu historia vivida. ¿Qué perfil usás y qué viaja de tu identidad?",
+  "pieza": "SP-ESPORIA",
+  "grupo": "Conjuros",
+  "nombre": "Esporia",
+  "sentido": "Empaquetar esta instancia como cartucho portable que germina en otro repo. Dos perfiles: «agnostic» (solo el método) y «seed» (todo el stack más la identidad base como semilla ofrecida).",
+  "ejemplo": "esporia — 0.5.0 perfil: seed — Arma el cartucho con el stack entero y la base-self como plantilla ofrecida, con SCRUB-LEDGER para revisión.",
+  "nota": "De espora (gr. sporá): propágulo que viaja y germina en otro lado. Prepara un cartucho local y revisable; no publica ni activa nada.",
+  "fuente": ".agents/nyamagia/spells/esporia.md"
+ },
+ {
+  "id": "osmosia",
+  "pregunta": "Otra instancia aprendió algo útil. ¿Cómo lo traés sin copiar su dominio, su identidad ni sus decisiones?",
+  "pieza": "SP-OSMOSIA",
+  "grupo": "Conjuros",
+  "nombre": "Osmosia",
+  "sentido": "Chupar aprendizajes agnósticos de otra instancia como candidatos inactivos. Solo cruzan la membrana los patrones portables: dominio, identidad y personas no pasan.",
+  "ejemplo": "osmosia — cartucho de otra instancia — Pasa cada candidato por la nota de traspaso y «observación, no incorporación»; propone los que sobreviven como realemas inactivos.",
+  "nota": "De ōsmós (griego, empujar), la raíz de ósmosis: movimiento a través de una membrana selectiva. Es solo lectura-y-propuesta; no activa nada ni importa permisos.",
+  "fuente": ".agents/nyamagia/spells/osmosia.md"
+ },
+ {
+  "id": "triangulia",
+  "pregunta": "Una afirmación suena fuerte y un patrón parece transferible a otro campo. ¿Cómo lo establecés en vez de darlo por sentado?",
+  "pieza": "SP-TRIANGULIA",
+  "grupo": "Conjuros",
+  "nombre": "Triangulia",
+  "sentido": "Triangular una afirmación o patrón cruzando vistas independientes. Cada sub-afirmación recibe tipo, fuente, alcance e incertidumbre; la fuerza sale del cruce, no de una sola mira.",
+  "ejemplo": "triangulia — «este patrón transfiere a otro dominio» — Separá observación, cálculo, supuesto e interpretación; contrastá bearings independientes.",
+  "nota": "De triangular (lat. triangulum): fijar una posición cruzando bearings, como en topografía. La forma general de lo que hace Estratigrafia en las capas del repo.",
+  "fuente": ".agents/nyamagia/spells/triangulia.md"
+ },
+ {
+  "id": "esclusia",
+  "pregunta": "El sistema produce más rápido de lo que podés testear a mano. ¿Cómo ves de un vistazo en qué sos vos el cuello de botella?",
+  "pieza": "SP-ESCLUSIA",
+  "grupo": "Conjuros",
+  "nombre": "Esclusia",
+  "sentido": "Mostrar todo lo que espera por vos: tareas con verificación manual o de host sin tildar, roadmaps frenados (blocked/paused) y propuestas en la cola. Reporta, no actúa.",
+  "ejemplo": "esclusia — Lista las tareas que esperan que corras algo a mano, los roadmaps que solo vos podés despausar y las decisiones abiertas; ordenado por lo que más traba.",
+  "nota": "De esclusa (esclusa de canal, del latín tardío exclusa, «cerrado»): donde el tráfico se junta hasta que alguien abre la compuerta. Solo lectura; no corre la verificación ni decide por vos.",
+  "fuente": ".agents/nyamagia/spells/esclusia.md"
+ },
+ {
+  "id": "conjuro",
+  "pregunta": "¿Qué necesitás conocer para usar el nombre de un conjuro en una tarea?",
+  "grupo": "Conceptos",
+  "nombre": "Conjuro",
+  "sentido": "Un nombre para pedir un trabajo definido. Su contrato cuenta qué recibe, qué puede cambiar y cómo termina.",
+  "ejemplo": "Al pedir «revelia» con una captura, esperás hechos, dudas y criterios para revisar el pedido.",
+  "nota": "La acción depende del alcance autorizado y de las herramientas disponibles.",
+  "fuente": ".agents/nyamagia/GRAMMAR.md#invocation"
+ },
+ {
+  "id": "realema",
+  "pregunta": "¿Qué tiene que explicar un párrafo para que sirva como realema?",
+  "grupo": "Conceptos",
+  "nombre": "Realema",
+  "sentido": "Un concepto del dominio que delimita algo del mundo, sus efectos y quién puede decidir sobre cada parte.",
+  "ejemplo": "Al escribir qué es una reserva, ubicá hasta cuándo se guarda el lugar y quién puede soltarlo.",
+  "nota": "Puede caber en un párrafo. Incluí un caso concreto que te haría revisar ese límite.",
+  "fuente": ".agents/nyamagia/templates/realema.md"
+ },
+ {
+  "id": "parecencia",
+  "pregunta": "Torbellino recuerda que Miyu parecía enojada. ¿De quién es esa impresión?",
+  "pieza": "RE-OBSERVATION-NOT-INCORPORATION",
+  "grupo": "Realemas",
+  "nombre": "Parecencia",
+  "sentido": "Realema que conserva a quien interpretó una escena como autora de su impresión, aun si después la revisa.",
+  "ejemplo": "Miyu dijo «Después hablamos». Torbellino puede recordar «Me pareció que Miyu estaba enojada».",
+  "nota": "Parecer + creencia. Si Miyu explica que estaba apurada, ambas versiones conservan su procedencia.",
+  "fuente": ".agents/nyamagia/realemas/observation-not-incorporation.md"
+ },
+ {
+  "id": "tesela",
+  "pregunta": "Una función te serviría en otro chat. ¿Qué tenés que saber antes de llevártela?",
+  "pieza": "TESELAS",
+  "grupo": "Conceptos",
+  "nombre": "Tesela",
+  "sentido": "Una pieza reutilizable del mosaico conecta un concepto del proyecto con los realemas que lo explican, el código que lo realiza y su documentación.",
+  "ejemplo": "Antes de entregar un ZIP, volvé a leer la selección y comprobá si todavía coincide con lo que empaquetaste.",
+  "nota": "En la familia Mosaico podés estudiar cada pieza. Probá explicar qué cambiaría al usarla en otra parte del proyecto.",
+  "fuente": ".agents/nyamagia/teselas/README.md"
+ },
+ {
+  "id": "formula",
+  "pregunta": "Tu intención requiere dos conjuros seguidos. ¿Qué autoridad tiene cada tramo?",
+  "grupo": "Conceptos",
+  "nombre": "Fórmula",
+  "sentido": "Unir conjuros con el signo + fija el orden. La salida del primero prepara lo que necesita el siguiente.",
+  "ejemplo": "specularia receta + ferralia — Revisamos la receta. Con las observaciones resueltas y el alcance acordado, la hacemos.",
+  "nota": "Si al segundo conjuro le falta un insumo o una autorización, la fórmula se detiene ahí.",
+  "fuente": ".agents/nyamagia/GRAMMAR.md#fórmulas-de-conjuros"
+ },
+ {
+  "id": "rol",
+  "pregunta": "¿A quién convocás cuando necesitás una mirada específica sobre el mismo cambio?",
+  "grupo": "Conceptos",
+  "nombre": "Rol",
+  "sentido": "Una perspectiva con una responsabilidad y un alcance. Permite pedir una mirada concreta sobre el mismo trabajo.",
+  "ejemplo": "La Cartógrafa identifica a quién afecta cambiar una reserva y qué persona podría explicar el caso dudoso.",
+  "nota": "Una segunda lectura hecha por la misma agente se registra como tal. Importa quién hizo la revisión.",
+  "fuente": ".agents/nyamagia/roles/cartografa.md"
+ },
+ {
+  "id": "workflow",
+  "pregunta": "Dos roles se pasan una tarea. ¿Dónde se establece qué recibe el segundo y cuándo termina?",
+  "grupo": "Conceptos",
+  "nombre": "Workflow",
+  "sentido": "Un recorrido de trabajo con pasos, relevos y una condición para terminar.",
+  "ejemplo": "En una prospección, una persona rastrea la práctica y otra busca un caso que la contradiga antes de proponerla.",
+  "nota": "Cada relevo conserva el alcance del pedido y explicita qué necesita recibir el siguiente paso.",
+  "fuente": ".agents/nyamagia/GRAMMAR.md#composition-and-growth"
+ },
+ {
+  "id": "constelacion",
+  "pregunta": "¿Cómo averiguás por qué una pieza del idioma está conectada con otra?",
+  "grupo": "Conceptos",
+  "nombre": "Constelación",
+  "sentido": "El mapa de piezas del Grimorio y sus relaciones. Cada flecha identifica su origen, su destino y su significado.",
+  "ejemplo": "Seguí una flecha de tipo invoca para ver qué workflow llama un conjuro.",
+  "nota": "El registro permite recorrer relaciones declaradas. El acceso efectivo se comprueba en el entorno.",
+  "fuente": ".agents/nyamagia/GRAMMAR.md#composition-and-growth"
+ },
+ {
+  "id": "modificador",
+  "pregunta": "¿Qué cambia cuando agregás «mae» a una invocación admitida?",
+  "grupo": "Conceptos",
+  "nombre": "Modificador",
+  "sentido": "Una palabra que ajusta el alcance de un conjuro en una combinación definida.",
+  "ejemplo": "Un pedido explícito de ferralia mae suma el push ordinario de los commits revisados a la rama y el remoto acordados.",
+  "nota": "En una fórmula, el modificador afecta sólo al término donde aparece. Una cita sirve de ejemplo.",
+  "fuente": ".agents/nyamagia/GRAMMAR.md#the-mae-modifier"
+ },
+ {
+  "id": "segunda-fruta-prohibida",
+  "pregunta": "Una comunidad conserva cada palabra de su fundadora. ¿Qué capacidad podría haber perdido?",
+  "grupo": "Conceptos",
+  "nombre": "La segunda fruta prohibida",
+  "sentido": "Tomamos la segunda fruta cuando usamos una enseñanza sobre la libertad para decidir quién tiene derecho a interpretarla.",
+  "ejemplo": "Una invitada señala a quién deja afuera nuestro mazo. «Primero aprendé el Grimorio», le contestamos. Su objeción queda sin escuchar.",
+  "nota": "Probá con esta misma carta. ¿Qué podría ver otra persona que nos diera razones para cambiarla?",
+  "fuente": ".agents/nyamagia/narrative/LA-SEGUNDA-FRUTA.es-AR.md"
+ },
+ {
+  "id": "retomar-trabajo",
+  "pregunta": "Se cae el host con medio documento indexado. ¿Qué comprobás antes de reintentar?",
+  "pieza": "TE-RECOVERABLE-LONG-RUNNING-WORK",
+  "grupo": "Mosaico",
+  "nombre": "Retomar a mitad de camino",
+  "sentido": "Antes de repetir un trabajo, averiguá qué quedó escrito y quién puede retomarlo.",
+  "ejemplo": "Si se corta la indexación de un documento, Knowledge conserva el original, limpia sus puntos parciales y vuelve a empezar. En el taller, la persona elige Retomar y abre una corrida nueva.",
+  "nota": "Un reintento del taller puede encontrar archivos que la corrida anterior ya modificó.",
+  "fuente": ".agents/nyamagia/teselas/recoverable-long-running-work.md",
+  "codigo": {
+   "ruta": "src/AngelNaira.Api/Services/PersonalityKnowledgeRecoveryHostedService.cs",
+   "fragmento": "await knowledgeService.RecoverStuckFilesAsync(stoppingToken);"
+  }
+ },
+ {
+  "id": "historial-en-vivo",
+  "pregunta": "Un turno llega por el historial y por el canal en vivo. ¿Cuántas veces debe aparecer?",
+  "pieza": "TE-HISTORY-LIVE-HANDOFF",
+  "grupo": "Mosaico",
+  "nombre": "Un turno, dos caminos",
+  "sentido": "Uní el historial guardado con los mensajes que llegan en vivo usando el ID de cada mensaje.",
+  "ejemplo": "Abrís un sueño justo cuando Torbellino habla. Su turno llega por el canal en vivo y vuelve a aparecer al cargar el historial. En pantalla ocupa una sola fila.",
+  "nota": "Si el cliente pierde la conexión, comprobá cuándo volvió a unirse al grupo antes de dar por recuperados los turnos.",
+  "fuente": ".agents/nyamagia/teselas/history-live-handoff.md",
+  "codigo": {
+   "ruta": "frontSrc/src/redesign/application/realtimeScope.ts",
+   "fragmento": "return live ? { ...message, ...live } : message;"
+  }
+ },
+ {
+  "id": "doble-lectura",
+  "pregunta": "Tu personaje cambia mientras se está exportando. ¿Cómo detectás un cartucho incoherente?",
+  "pieza": "TE-EXPORT-DOUBLE-READ",
+  "grupo": "Mosaico",
+  "nombre": "Doble lectura al exportar",
+  "sentido": "Un cartucho reúne piezas que pueden cambiar mientras se empaquetan. Compará la selección al principio y al final.",
+  "ejemplo": "Si entra un turno mientras exportás a Kori y las capturas difieren, el intento se descarta. Al repetirlo con la historia estable, el ZIP incluye el turno.",
+  "nota": "En Knowledge se releen las filas de Postgres. Los vectores de Qdrant se capturan una sola vez.",
+  "fuente": ".agents/nyamagia/teselas/export-double-read.md",
+  "codigo": {
+   "ruta": "src/AngelNaira.Infrastructure/Portability/CharacterCartridgeExportService.cs",
+   "fragmento": "if (!string.Equals(before.Fingerprint, after.Fingerprint, StringComparison.Ordinal))"
+  }
+ },
+ {
+  "id": "mensaje-humano",
+  "pregunta": "Tu mensaje ya se ve y el personaje todavía no contestó. ¿Qué pieza estás mirando?",
+  "grupo": "Mosaico",
+  "nombre": "El mensaje ya es tuyo",
+  "sentido": "Seguí las palabras de quien escribe desde la fila que aparece en pantalla hasta el evento que abre el turno de la IA.",
+  "ejemplo": "Miyu manda una foto con texto. Su mensaje ya se ve mientras sube la imagen. El servidor registra el envío cuando incorpora UserMessageSent.",
+  "nota": "Hebraria identifica a quien habló. El realema para distinguir la fila local, la escritura durable y el inicio de la respuesta sigue en borrador.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/mosaico-chat-configuraciones.md#el-mensaje-humano-que-abre-el-turno-individual",
+  "codigo": {
+   "ruta": "frontSrc/src/redesign/components/MessageList.tsx",
+   "fragmento": "<UserMessage key={row.key} item={row.item} vals={vals} />"
+  }
+ },
+ {
+  "id": "elegir-instancia",
+  "pregunta": "Querés continuar con la Torbellino que conocés. ¿Qué elegís al abrir el chat?",
+  "grupo": "Mosaico",
+  "nombre": "¿Con cuál Kori seguimos?",
+  "sentido": "Hebraria distingue a la instancia que vivió una historia del perfil que tiene permiso para entrar.",
+  "ejemplo": "Hay dos Kori. Si se revoca el acceso a la que elegiste, el selector te devuelve la decisión aunque todavía puedas hablar con la otra.",
+  "nota": "El servidor vuelve a comprobar el acceso al enviar. Un nombre o una elección vieja en pantalla pueden apuntar a la historia equivocada.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/mosaico-chat-configuraciones.md#elegir-con-cuál-instancia-continuar",
+  "codigo": {
+   "ruta": "frontSrc/src/redesign/application/characterInstanceSelection.ts",
+   "fragmento": "&& requiredProfiles.every((profileId) => candidate.activeProfileIds.includes(profileId))"
+  }
+ },
+ {
+  "id": "fuente-de-la-ficha",
+  "pregunta": "Una ficha resume algo que dijo un personaje. ¿Cómo volvés a lo que dijo?",
+  "grupo": "Mosaico",
+  "nombre": "Volver a lo que se dijo",
+  "sentido": "Parecencia ayuda a revisar de dónde salió una afirmación. La ficha de una entidad guarda referencias al material que la respalda o la contradice.",
+  "ejemplo": "Abrís una referencia antigua. Aunque el mensaje ya salió de la ventana reciente, la ficha lo busca por ID. Una interpretación cargada a mano conserva quién la aportó.",
+  "nota": "En un grupo, el rol de un mensaje puede corresponder a varias participantes. Falta una guía del gesto de abrir el detalle.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/germinia-chat-configuraciones-segunda-pasada.md#volver-desde-una-ficha-a-lo-que-se-dijo",
+  "codigo": {
+   "ruta": "frontSrc/src/components/CognitionPanel/EntityMemoryWidget.tsx",
+   "fragmento": "setEvidence(await getEntityEvidence(characterId, id))"
+  }
+ },
+ {
+  "id": "perspectiva-del-turno",
+  "pregunta": "Al releer un chat grupal, ¿qué cambia según quién toma ahora la palabra?",
+  "grupo": "Mosaico",
+  "nombre": "Hablar desde mi lugar",
+  "sentido": "Hebraria orienta la lectura del historial grupal. Cada instancia necesita reconocer lo que dijo y distinguirlo de las voces que escuchó.",
+  "ejemplo": "Dos Kori comparten una ficha. Cuando le toca a una, sus líneas anteriores llegan como propias y las de la otra llevan su nombre.",
+  "nota": "En el chat de código también importa quién habló. Un mensaje con rol de transporte user puede venir de otra IA.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/germinia-chat-configuraciones-segunda-pasada.md#leer-un-historial-desde-el-lugar-de-quien-toma-la-palabra",
+  "codigo": {
+   "ruta": "src/AngelNaira.Pipeline/Workflows/GroupCharacterNode.cs",
+   "fragmento": ": new ConversationMessage(\"user\", $\"[{name}]: {text}\"));"
+  }
+ },
+ {
+  "id": "compartir-historia",
+  "pregunta": "Se revocó el acceso a una historia compartida. ¿Cuándo se comprueba el permiso?",
+  "grupo": "Mosaico",
+  "nombre": "Cerrar el próximo acceso",
+  "sentido": "Compartir una instancia permite que otro perfil converse con quien ya vivió esos episodios. Su dueña puede retirar ese acceso.",
+  "ejemplo": "Dos perfiles hablan con la misma Kori. Tras revocar uno, su próximo envío se rechaza y el otro conserva el acceso.",
+  "nota": "Hebraria sitúa cada episodio. Un turno aceptado antes de la revocación conserva el perfil y la revisión con que entró.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/germinia-chat-configuraciones-segunda-pasada.md#compartir-una-historia-y-revocar-el-próximo-acceso",
+  "codigo": {
+   "ruta": "src/AngelNaira.Infrastructure/Services/CharacterInstanceService.cs",
+   "fragmento": "assignment.RevokedAt = now;"
+  }
+ },
+ {
+  "id": "escuchar-en-pausa",
+  "pregunta": "Si una conversación está en pausa, ¿qué parte del canal puede seguir escuchando?",
+  "grupo": "Mosaico",
+  "nombre": "Escuchar en pausa",
+  "sentido": "Parecencia distingue lo que se dijo, lo que llega al contexto y lo que puede incorporarse como recuerdo.",
+  "ejemplo": "En Discord dos personas dicen «azul» con el bot en pausa. El registro guarda quién dijo cada «azul». El historial ordinario puede devolver dos líneas iguales.",
+  "nota": "La memoria de entidades sí puede recuperar el nombre dentro de su ventana. Al reutilizar la pieza, seguí la atribución hasta quien la lee.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/germinia-chat-configuraciones-segunda-pasada.md#escuchar-un-canal-en-pausa",
+  "codigo": {
+   "ruta": "src/AngelNaira.Api/Controllers/DiscordController.cs",
+   "fragmento": "SpeakerDisplayName = request.DisplayName,"
+  }
+ },
+ {
+  "id": "confirmar-el-plan",
+  "pregunta": "El taller preparó un plan. ¿Qué gesto habilita el siguiente paso?",
+  "grupo": "Mosaico",
+  "nombre": "El plan que confirmaste",
+  "sentido": "Quien opera el taller puede revisar qué archivos tocará la instalación del Roadmap Kit antes de confirmar.",
+  "ejemplo": "Mientras leés la vista previa, cambia el workspace. Al confirmar, el servicio recalcula el plan. Si la huella cambió, te muestra el nuevo para que decidas.",
+  "nota": "Hay implementación y guía. Falta un realema de producto que defina el alcance de esa decisión.",
+  "fuente": "roadmaps/open/RM-006-skills-runtime/research/germinia-chat-configuraciones-segunda-pasada.md#una-pieza-del-taller-con-el-vínculo-de-dominio-pendiente",
+  "codigo": {
+   "ruta": "src/AngelNaira.Infrastructure/CodeWorkspace/Roadmaps/RoadmapKitWorkspaceService.cs",
+   "fragmento": "if (!string.Equals(current.PlanFingerprint, planFingerprint, StringComparison.OrdinalIgnoreCase))"
+  }
+ },
+ {
+  "id": "metabolia",
+  "pregunta": "Tenés que agregar una columna a un read-model. ¿Cómo generás la migración sin mezclar cadenas de contexto?",
+  "pieza": "SP-METABOLIA",
+  "grupo": "Oficios",
+  "nombre": "Metabolia",
+  "sentido": "Cambiar el esquema y generar la migración EF Core con el patrón multi-contexto de este repo.",
+  "ejemplo": "metabolia — Agregá la columna al read-model de código y generá la migración con su --context.",
+  "nota": "Del griego metabolē, transformación (como metabolismo): la metamorfosis del esquema.",
+  "fuente": ".agents/nyamagia/spells/metabolia.md"
+ },
+ {
+  "id": "portalia",
+  "pregunta": "Querés exponer una operación nueva por HTTP. ¿Cómo lo hacés sin inventar un patrón de errores o de DI?",
+  "pieza": "SP-PORTALIA",
+  "grupo": "Oficios",
+  "nombre": "Portalia",
+  "sentido": "Agregar un endpoint REST copiando las convenciones de los controllers existentes.",
+  "ejemplo": "portalia — Exponé la operación nueva copiando un controller real; el controller sólo orquesta.",
+  "nota": "Del latín porta, puerta: la puerta HTTP que se abre a la aplicación.",
+  "fuente": ".agents/nyamagia/spells/portalia.md"
+ },
+ {
+  "id": "vestigia",
+  "pregunta": "Llega un reporte de bug. ¿Qué escribís antes de tocar el fix?",
+  "pieza": "SP-VESTIGIA",
+  "grupo": "Oficios",
+  "nombre": "Vestigia",
+  "sentido": "Convertir un reporte de bug en un test que falla (rojo) antes de arreglarlo.",
+  "ejemplo": "vestigia — Reproducí el bug en un test que falle; recién después tocás el fix.",
+  "nota": "Del latín vestigium, huella: capturar la huella del bug como prueba roja antes del arreglo.",
+  "fuente": ".agents/nyamagia/spells/vestigia.md"
+ },
+ {
+  "id": "moralia",
+  "pregunta": "Entrás a un repo nuevo. ¿Cómo capturás sus convenciones para que el resto del swarm las siga?",
+  "pieza": "SP-MORALIA",
+  "grupo": "Oficios",
+  "nombre": "Moralia",
+  "sentido": "Estudiar un repo y escribir sus convenciones para que el resto del swarm las siga.",
+  "ejemplo": "moralia — Recorré el repo y documentá sus convenciones reales, con archivos de ejemplo.",
+  "nota": "Del latín mores, costumbres (ecoa la Moralia de Plutarco): leer y escribir las costumbres del repo.",
+  "fuente": ".agents/nyamagia/spells/moralia.md"
+ },
+ {
+  "id": "nexalia",
+  "pregunta": "Hay que subir un paquete y algo se rompe. ¿Cómo lo arreglás sin tocar los pines intencionales?",
+  "pieza": "SP-NEXALIA",
+  "grupo": "Oficios",
+  "nombre": "Nexalia",
+  "sentido": "Subir la versión de un paquete y arreglar lo que rompa, respetando los pines intencionales.",
+  "ejemplo": "nexalia — Subí la versión, arreglá lo que rompe y no toques los pines marcados a propósito.",
+  "nota": "Del latín nexus, atadura: levantar la atadura de una dependencia sin cortar los pines.",
+  "fuente": ".agents/nyamagia/spells/nexalia.md"
+ },
+ {
+  "id": "glosaria",
+  "pregunta": "Cambió el código y la doc quedó vieja. ¿Cómo la ponés al día sin cambiar el tono del repo?",
+  "pieza": "SP-GLOSARIA",
+  "grupo": "Oficios",
+  "nombre": "Glosaria",
+  "sentido": "Actualizar la documentación (XML-docs, README) del código que cambió, en el idioma y tono del repo.",
+  "ejemplo": "glosaria — Sincronizá la doc con el cambio, conservando el idioma y el tono del repo.",
+  "nota": "Del griego glossa, glosa: mantener la documentación como la glosa viva del código.",
+  "fuente": ".agents/nyamagia/spells/glosaria.md"
+ },
+ {
+  "id": "gregaria",
+  "pregunta": "Necesitás un aggregate event-sourced nuevo. ¿Con qué patrón exacto de este repo?",
+  "pieza": "SP-GREGARIA",
+  "grupo": "Oficios",
+  "nombre": "Gregaria",
+  "sentido": "Crear un aggregate event-sourced con el patrón exacto del repo (Eventuous, handlers estáticos con yield).",
+  "ejemplo": "gregaria — Creá el aggregate con el patrón Eventuous del repo: handlers estáticos con yield.",
+  "nota": "Del latín grex, rebaño (ad-gregare, reunir en uno): el agregado que junta sus eventos en un cuerpo.",
+  "fuente": ".agents/nyamagia/spells/gregaria.md"
+ },
+ {
+  "id": "firmalia",
+  "pregunta": "Un test a veces pasa y a veces falla. ¿Cómo lo diagnosticás y lo afirmás?",
+  "pieza": "SP-FIRMALIA",
+  "grupo": "Oficios",
+  "nombre": "Firmalia",
+  "sentido": "Diagnosticar y estabilizar un test intermitente (a veces pasa, a veces falla).",
+  "ejemplo": "firmalia — Diagnosticá por qué titubea el test y afirmalo para que corra parejo.",
+  "nota": "Del latín firmare, afirmar: afirmar el test que titubea.",
+  "fuente": ".agents/nyamagia/spells/firmalia.md"
+ },
+ {
+  "id": "nihilaria",
+  "pregunta": "El build se mantiene en 0 CS8. ¿Cómo arreglás la nulabilidad sin dejar warnings?",
+  "pieza": "SP-NIHILARIA",
+  "grupo": "Oficios",
+  "nombre": "Nihilaria",
+  "sentido": "Escribir o arreglar C# con nulabilidad sin dejar warnings CS86xx (el build se mantiene en 0 CS8).",
+  "ejemplo": "nihilaria — Resolvé la nulabilidad sin dejar ningún warning CS86xx.",
+  "nota": "Del latín nihil, nada/null: domar el null hasta que no quede ningún warning.",
+  "fuente": ".agents/nyamagia/spells/nihilaria.md"
+ },
+ {
+  "id": "nominalia",
+  "pregunta": "Hay que renombrar un símbolo en todo el repo. ¿Cómo lo hacés sin romper referencias?",
+  "pieza": "SP-NOMINALIA",
+  "grupo": "Oficios",
+  "nombre": "Nominalia",
+  "sentido": "Renombrar un símbolo en todo el repo de forma segura (find_references + apply_patch + verificar).",
+  "ejemplo": "nominalia — Buscá todas las referencias, renombrá y verificá que nada quede colgado.",
+  "nota": "Del latín nomen, nombre (el rito romano de la Nominalia): el rito de renombrar sin romper referencias.",
+  "fuente": ".agents/nyamagia/spells/nominalia.md"
+ },
+ {
+  "id": "vigilaria",
+  "pregunta": "Llega un diff. ¿Cómo lo revisás contra el threat model T1–T10?",
+  "pieza": "SP-VIGILARIA",
+  "grupo": "Oficios",
+  "nombre": "Vigilaria",
+  "sentido": "Revisar un diff contra el threat model de Kerberos (T1–T10) y reportar hallazgos con severidad + archivo:línea.",
+  "ejemplo": "vigilaria — Revisá el diff contra T1–T10 y reportá cada hallazgo con severidad y archivo:línea.",
+  "nota": "Del latín vigil, la vigilia: la guardia que se monta sobre un diff contra el threat model.",
+  "fuente": ".agents/nyamagia/spells/vigilaria.md"
+ },
+ {
+  "id": "matricia",
+  "pregunta": "Descubrís un procedimiento repetible del repo. ¿Cómo lo codificás como skill?",
+  "pieza": "SP-MATRICIA",
+  "grupo": "Oficios",
+  "nombre": "Matricia",
+  "sentido": "Crear o editar otras skills en el formato del contrato (la meta-skill que bootstrapea el catálogo).",
+  "ejemplo": "matricia — Codificá el procedimiento como skill, con pasos concretos y archivos reales.",
+  "nota": "Del latín matrix, molde: el molde que da forma a otras skills.",
+  "fuente": ".agents/nyamagia/spells/matricia.md"
+ },
+ {
+  "id": "viridalia",
+  "pregunta": "Querés sincronizar main y dejar toda la suite en verde. ¿Por dónde empezás?",
+  "pieza": "SP-VIRIDALIA",
+  "grupo": "Oficios",
+  "nombre": "Viridalia",
+  "sentido": "Sincronizar main local con el remoto y dejar toda la suite en verde, incluidos los tests de integración con Docker.",
+  "ejemplo": "viridalia — Sincronizá main, corré toda la suite y dejala en verde antes de seguir.",
+  "nota": "Del latín viridis, verde: llevar la suite entera al verde sobre un main sincronizado.",
+  "fuente": ".agents/nyamagia/spells/viridalia.md"
+ },
+ {
+  "id": "probalia",
+  "pregunta": "Agregaste comportamiento verificable. ¿Cómo escribís los tests y los corrés hasta verde?",
+  "pieza": "SP-PROBALIA",
+  "grupo": "Oficios",
+  "nombre": "Probalia",
+  "sentido": "Escribir o extender tests siguiendo el estilo del repo (xUnit) y correrlos hasta verde.",
+  "ejemplo": "probalia — Escribí los tests imitando un test similar del repo y corrélos hasta verde.",
+  "nota": "Del latín probare, probar: autorar las pruebas que mantienen honesto el comportamiento.",
+  "fuente": ".agents/nyamagia/spells/probalia.md"
+ },
+ {
+  "id": "consecralia",
+  "pregunta": "Terminó una épica en pending/. ¿Cómo la promovés a documentación permanente?",
+  "pieza": "SP-CONSECRALIA",
+  "grupo": "Oficios",
+  "nombre": "Consecralia",
+  "sentido": "Promover una épica/spike terminada de pending/ a documentación permanente en docs/ (reescrita como referencia).",
+  "ejemplo": "consecralia — Promové la épica terminada a docs/, reescrita como referencia, no como ledger.",
+  "nota": "Del latín consecrare, consagrar: consagrar lo terminado de pending a documentación permanente.",
+  "fuente": ".agents/nyamagia/spells/consecralia.md"
+ }
+]

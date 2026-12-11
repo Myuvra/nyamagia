@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Grimorio de Nairalia</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/navegacion.css">
+</head>
+<body>
+  <a class="skip-link" href="#document">Saltar al documento</a>
+  <nav class="vistas" aria-label="Vistas del Grimorio">
+    <a href="/" aria-current="page">Biblioteca</a><a href="/cartas">Baraja</a>
+  </nav>
+  <header class="topbar">
+    <div class="brand" aria-label="Grimorio de Nairalia">
+      <span class="sigil" aria-hidden="true">✦</span>
+      <div>
+        <p class="eyebrow">IDENTIDAD DEL REPOSITORIO</p>
+        <h1>Grimorio de <span id="identity-name">Nairalia</span></h1>
+      </div>
+    </div>
+    <label class="search">
+      <span class="sr-only">Buscar en el grimorio</span>
+      <span aria-hidden="true">⌕</span>
+      <input id="search" type="search" placeholder="Buscar conjuros, contratos, relaciones…" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+    <div class="stats" id="stats" aria-live="polite">Cargando constelación…</div>
+  </header>
+
+  <div class="workspace">
+    <aside class="library" aria-label="Biblioteca del grimorio">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BIBLIOTECA VIVA</p>
+          <h2>Lenguaje</h2>
+        </div>
+        <button id="clear-filter" class="quiet-button" type="button">Todo</button>
+      </div>
+      <nav id="categories" class="categories" aria-label="Categorías"></nav>
+      <div id="result-count" class="result-count"></div>
+      <div id="documents" class="document-list" role="list"></div>
+    </aside>
+
+    <main id="document" class="reader" tabindex="-1">
+      <div id="reader-loading" class="empty-state">
+        <span class="orb" aria-hidden="true"></span>
+        <h2>Abriendo el grimorio…</h2>
+        <p>Las páginas se leen directamente desde el repositorio.</p>
+      </div>
+      <article id="article" hidden>
+        <header class="article-header">
+          <div id="article-chips" class="chips"></div>
+          <h2 id="article-title"></h2>
+          <p id="article-summary" class="lede"></p>
+          <code id="article-path"></code>
+          <div id="article-cards" hidden></div>
+        </header>
+        <div id="article-body" class="markdown"></div>
+      </article>
+    </main>
+
+    <aside class="constellation" aria-label="Relaciones del documento">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CONSTELACIÓN</p>
+          <h2>Relaciones</h2>
+        </div>
+      </div>
+      <p class="constellation-help">Lo que este artefacto invoca, gobierna, adapta o documenta.</p>
+      <div id="relations" class="relations"></div>
+      <div class="legend">
+        <span><i class="out"></i> sale de esta página</span>
+        <span><i class="in"></i> llega a esta página</span>
+      </div>
+    </aside>
+  </div>
+
+  <template id="document-template">
+    <button class="document-card" type="button" role="listitem">
+      <span class="document-kind"></span>
+      <strong></strong>
+      <small></small>
+    </button>
+  </template>
+  <script src="/markdown.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>
